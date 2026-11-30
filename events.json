@@ -1,575 +1,5 @@
 [
   {
-    "id": "mb-20261124-dessel-seniorenmountainbikers-okra",
-    "title": "Seniorenmountainbikers OKRA",
-    "date": "2026-11-24",
-    "location": "Dessel",
-    "type": "MTB",
-    "distances": [
-      45
-    ],
-    "organizer": "OKRA",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261124-dessel-seniorenmountainbikers-okra",
-    "price": "",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.2391,
-    "lon": 5.1128,
-    "start": "Parking Tabloo, Gravensteen 3, 2480 Dessel, België"
-  },
-  {
-    "id": "mb-20261128-ertvelde-houtland-vtt-amp-cyclo",
-    "title": "Houtland VTT & Cyclo",
-    "date": "2026-11-28",
-    "location": "Ertvelde",
-    "type": "MTB",
-    "distances": [
-      25,
-      47
-    ],
-    "organizer": "TC Houtland",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261128-ertvelde-houtland-vtt-amp-cyclo",
-    "price": "€ 6,00 – € 8,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.1794,
-    "lon": 3.7472,
-    "start": "Sportoase Ertvelde, Guldensporenlaan 34, 9940 Ertvelde, België"
-  },
-  {
-    "id": "fs-60394",
-    "title": "Strandrace Katwijk Fietst",
-    "date": "2026-11-28",
-    "location": "Katwijk",
-    "type": "MTB",
-    "distances": [
-      51
-    ],
-    "organizer": "Wielersport Katwijk",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/60394/strandrace-katwijk-fietst",
-    "price": "€ 23,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.1899,
-    "lon": 4.4146,
-    "start": "Boulevard Zeezijde 21, Katwijk aan Zee, Katwijk, Nederland",
-    "startLat": 52.19206,
-    "startLon": 4.38053
-  },
-  {
-    "id": "mb-20261128-rillaar-rillaar-hurissalm-",
-    "title": "Rillaar (Hurissalm)",
-    "date": "2026-11-28",
-    "location": "Rillaar",
-    "type": "MTB",
-    "distances": [
-      35
-    ],
-    "organizer": "Rillaarse Bikers",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261128-rillaar-rillaar-hurissalm-",
-    "price": "€ 5,00 – € 7,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 50.9757,
-    "lon": 4.8929,
-    "start": "Rillaar Het Schors, Diestsesteenweg 320, 3202 Rillaar, België"
-  },
-  {
-    "id": "gd-brugse-zot-offroad-vbr-4",
-    "title": "Brugse Zot Offroad   VBR",
-    "date": "2026-11-28",
-    "location": "Sint-Kruis",
-    "type": "MTB",
-    "distances": [
-      30,
-      45,
-      60
-    ],
-    "organizer": "ST. MICHIELSE TRAPPERS WTC",
-    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/brugse-zot-offroad-vbr-4",
-    "price": "",
-    "source": "GoDare",
-    "country": "BE",
-    "lat": 51.2185,
-    "lon": 3.273,
-    "start": "Sint-Andreaslyceum Sint-Kruis (SASK), Veltemweg, 8310 Sint-Kruis, België"
-  },
-  {
-    "id": "mb-20261128-sint-kruis-brugge-brugse-zot-offroad",
-    "title": "Brugse Zot Offroad",
-    "date": "2026-11-28",
-    "location": "Sint-Kruis-Brugge",
-    "type": "MTB",
-    "distances": [
-      25,
-      42,
-      58
-    ],
-    "organizer": "St. Micheielse Trappers",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261128-sint-kruis-brugge-brugse-zot-offroad",
-    "price": "€ 6,00 – € 8,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.2185,
-    "lon": 3.273,
-    "start": "Sint-Andreaslyceum Sint-Kruis, Veltemweg, 8310 Sint-Kruis-Brugge, België"
-  },
-  {
-    "id": "fs-59406",
-    "title": "Gooische Strade Bianche XV",
-    "date": "2026-11-28",
-    "location": "Soest",
-    "type": "Gravel",
-    "distances": [
-      60,
-      90
-    ],
-    "organizer": "Tempo Soest",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59406/gooische-strade-bianche-xv-2026",
-    "price": "€ 17,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.1746,
-    "lon": 5.291,
-    "start": "Peter's Baan, Eemweg 2b Soest, Soest, Nederland",
-    "startLat": 52.1782,
-    "startLon": 5.31871
-  },
-  {
-    "id": "mb-20261129-brecht-rondom-brecht",
-    "title": "Rondom Brecht",
-    "date": "2026-11-29",
-    "location": "Brecht",
-    "type": "MTB",
-    "distances": [
-      25,
-      35,
-      45
-    ],
-    "organizer": "WTC De Stoempers",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261129-brecht-rondom-brecht",
-    "price": "€ 6,00 – € 8,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.3485,
-    "lon": 4.6399,
-    "start": "Garage Felix, Heiken 66, 2960 Brecht, België"
-  },
-  {
-    "id": "mb-20261129-brecht-strade-stoempatori-grvl",
-    "title": "Strade Stoempatori GRVL",
-    "date": "2026-11-29",
-    "location": "Brecht",
-    "type": "MTB",
-    "distances": [
-      56,
-      76,
-      96
-    ],
-    "organizer": "WTC De Stoempers",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261129-brecht-strade-stoempatori-grvl",
-    "price": "€ 15,50 – € 17,50",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.3485,
-    "lon": 4.6399,
-    "start": "Garage Felix, Heiken 66, 2960 Brecht, België"
-  },
-  {
-    "id": "gd-strade-stoempatori-grvl-vwb",
-    "title": "Strade Stoempatori GRVL   VWB",
-    "date": "2026-11-29",
-    "location": "Brecht",
-    "type": "Gravel",
-    "distances": [],
-    "organizer": "WTC DE STOEMPERS",
-    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/strade-stoempatori-grvl-vwb",
-    "price": "",
-    "source": "GoDare",
-    "country": "BE",
-    "lat": 51.3485,
-    "lon": 4.6399,
-    "start": "Garage Felix, Heiken  66, 2960 Brecht, België"
-  },
-  {
-    "id": "gd-de-classic-beachrace",
-    "title": "Dé Classic Beachrace",
-    "date": "2026-11-29",
-    "location": "Bredene",
-    "type": "MTB",
-    "distances": [],
-    "organizer": "Twins Club Bredene",
-    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/de-classic-beachrace",
-    "price": "",
-    "source": "GoDare",
-    "country": "BE",
-    "lat": 51.2408,
-    "lon": 2.9648,
-    "start": "Twins Club Bredene Strandpost 1, Driftweg 69, 8450 Bredene, België"
-  },
-  {
-    "id": "gd-toertocht-gassel",
-    "title": "Toertocht Gassel",
-    "date": "2026-11-29",
-    "location": "Den Hoorn",
-    "type": "MTB",
-    "distances": [
-      45
-    ],
-    "organizer": "TWC De Tweewielers Gassel",
-    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/toertocht-gassel",
-    "price": "",
-    "source": "GoDare",
-    "country": "NL",
-    "lat": 53.0253,
-    "lon": 4.7527,
-    "start": "Pontweg  1, 1797SN Den Hoorn, Nederland"
-  },
-  {
-    "id": "fs-60428",
-    "title": "Toertocht Gassel Gravel",
-    "date": "2026-11-29",
-    "location": "Gassel",
-    "type": "Gravel",
-    "distances": [
-      53,
-      70
-    ],
-    "organizer": "TWC De Tweewielers Gassel",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/60428/toertocht-gassel-gravel",
-    "price": "€ 7,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 51.7404,
-    "lon": 5.7805,
-    "start": "Dorpstraat 2, Gassel, Nederland",
-    "startLat": 51.7401,
-    "startLon": 5.78052
-  },
-  {
-    "id": "tt-toertocht-gassel",
-    "title": "Toertocht Gassel",
-    "date": "2026-11-29",
-    "location": "Gassel",
-    "type": "MTB",
-    "distances": [
-      45
-    ],
-    "organizer": "TWC De Tweewielers Gassel",
-    "sourceUrl": "https://www.toertochten.be/events/toertocht-gassel/",
-    "price": "€ 5,50",
-    "source": "Toertochten.be",
-    "lat": 51.7376,
-    "lon": 5.7869,
-    "country": "NL"
-  },
-  {
-    "id": "tt-orbea-mtb-challenge",
-    "title": "ORBEA MTB-Challenge",
-    "date": "2026-11-29",
-    "location": "Lemelerveld",
-    "type": "MTB",
-    "distances": [
-      40,
-      60,
-      95
-    ],
-    "organizer": "Cycling Lemelerveld",
-    "sourceUrl": "https://www.toertochten.be/events/orbea-mtb-challenge/",
-    "price": "€ 15,00",
-    "source": "Toertochten.be",
-    "lat": 52.4402,
-    "lon": 6.3437,
-    "country": "NL"
-  },
-  {
-    "id": "fs-59892",
-    "title": "Hezinger Grens Classic Gravel Nutter",
-    "date": "2026-11-29",
-    "location": "Nabij Vasse",
-    "type": "Gravel",
-    "distances": [
-      60,
-      85
-    ],
-    "organizer": "WTC Geesteren",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59892/hezinger-grens-classic-2026-gravel",
-    "price": "€ 11,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.4338,
-    "lon": 6.8323,
-    "start": "Camping en vakantiepark de Witte berg, Wittebergweg 9, Nabij Vasse, Nederland",
-    "startLat": 52.42369,
-    "startLon": 6.89316
-  },
-  {
-    "id": "fs-59893",
-    "title": "Hezinger Grens Classic MTB Nutter",
-    "date": "2026-11-29",
-    "location": "Nabij Vasse",
-    "type": "MTB",
-    "distances": [
-      35,
-      45,
-      55
-    ],
-    "organizer": "WTC Geesteren",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59893/hezinger-grens-classic-2026-mtb",
-    "price": "€ 11,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.4338,
-    "lon": 6.8323,
-    "start": "Camping en vakantiepark de Witte berg, Wittebergweg 9, Nabij Vasse, Nederland",
-    "startLat": 52.42366,
-    "startLon": 6.89317
-  },
-  {
-    "id": "mb-20261129-pelt-rupsen-mtb-amp-gravel-ride",
-    "title": "Rupsen MTB & Gravel Ride",
-    "date": "2026-11-29",
-    "location": "Pelt",
-    "type": "Both",
-    "distances": [
-      10,
-      23,
-      30,
-      40,
-      50,
-      70
-    ],
-    "organizer": "WTC De Dikke Rupsen",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261129-pelt-rupsen-mtb-amp-gravel-ride",
-    "price": "€ 6,00 – € 8,00",
-    "source": "Mountainbike.be",
-    "country": "",
-    "lat": 51.2198,
-    "lon": 5.4299,
-    "start": "De Vranken, Herent 122, 3910 Pelt, België"
-  },
-  {
-    "id": "fs-60489",
-    "title": "RTC Graveltocht",
-    "date": "2026-11-29",
-    "location": "Prinsenbeek",
-    "type": "Gravel",
-    "distances": [
-      80
-    ],
-    "organizer": "RTC Prinsenbeek",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/60489/rtc-graveltocht",
-    "price": "€ 7,50",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 51.6003,
-    "lon": 4.7186,
-    "start": "Heisprong 15, Prinsenbeek, Nederland",
-    "startLat": 51.60095,
-    "startLon": 4.70674
-  },
-  {
-    "id": "fs-59801",
-    "title": "RTC Veldrit",
-    "date": "2026-11-29",
-    "location": "Prinsenbeek",
-    "type": "MTB",
-    "distances": [
-      40,
-      55
-    ],
-    "organizer": "RTC Prinsenbeek",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59801/rtc-veldrit-2026",
-    "price": "€ 7,50",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 51.6003,
-    "lon": 4.7186,
-    "start": "Heisprong 15, Prinsenbeek, Nederland",
-    "startLat": 51.60368,
-    "startLon": 4.70309
-  },
-  {
-    "id": "mb-20261129-tielrode-wase-ardennenrit",
-    "title": "Wase Ardennenrit",
-    "date": "2026-11-29",
-    "location": "Tielrode",
-    "type": "MTB",
-    "distances": [
-      34,
-      40,
-      52
-    ],
-    "organizer": "Toelichting",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261129-tielrode-wase-ardennenrit",
-    "price": "€ 6,00 – € 8,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 51.1126,
-    "lon": 4.1753,
-    "start": "VK Tielrode, Burgemeester Siegfried Buytaertdreef 10, 9140 Tielrode, België"
-  },
-  {
-    "id": "gd-wase-ardennenrit-gravel-vwb",
-    "title": "Wase Ardennenrit gravel   VWB",
-    "date": "2026-11-29",
-    "location": "Tielrode",
-    "type": "Gravel",
-    "distances": [
-      66,
-      75
-    ],
-    "organizer": "Ronde van het Waasland",
-    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/wase-ardennenrit-gravel-vwb",
-    "price": "",
-    "source": "GoDare",
-    "country": "BE",
-    "lat": 51.1126,
-    "lon": 4.1753,
-    "start": "Tielrode Burgemeester Siegfried, Buytaertdreef  10, 9140 Tielrode, België, Facebook"
-  },
-  {
-    "id": "fs-60063",
-    "title": "ATB tocht Brabantia",
-    "date": "2026-11-29",
-    "location": "Veldhoven",
-    "type": "MTB",
-    "distances": [
-      35,
-      55
-    ],
-    "organizer": "TWC-ATB Brabantia",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/60063/atb-tocht-brabantia-2026",
-    "price": "€ 7,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 51.4077,
-    "lon": 5.3927,
-    "start": "toterfout 13 A, Veldhoven, Nederland",
-    "startLat": 51.41722,
-    "startLon": 5.35172
-  },
-  {
-    "id": "fs-59843",
-    "title": "Pepernoten gravel tocht",
-    "date": "2026-11-29",
-    "location": "Ysselsteyn",
-    "type": "Gravel",
-    "distances": [
-      81
-    ],
-    "organizer": "TC Ysselsteyn",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59843/pepernoten-gravel-tocht-2026",
-    "price": "€ 7,00",
-    "source": "Fietssport.nl",
-    "country": "",
-    "lat": 51.4899,
-    "lon": 5.8962,
-    "start": "Lovinckplein 2, Ysselsteyn",
-    "startLat": 51.49017,
-    "startLon": 5.89552
-  },
-  {
-    "id": "fs-59844",
-    "title": "Pepernotentocht",
-    "date": "2026-11-29",
-    "location": "Ysselsteyn",
-    "type": "MTB",
-    "distances": [
-      32,
-      48,
-      58
-    ],
-    "organizer": "TC Ysselsteyn",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59844/pepernotentocht-2026",
-    "price": "€ 7,00",
-    "source": "Fietssport.nl",
-    "country": "",
-    "lat": 51.4899,
-    "lon": 5.8962,
-    "start": "Lovinckplein 2, Ysselsteyn",
-    "startLat": 51.49014,
-    "startLon": 5.89557
-  },
-  {
-    "id": "gd-pepernotentocht-2026",
-    "title": "Pepernotentocht 2026",
-    "date": "2026-11-29",
-    "location": "Ysselsteyn",
-    "type": "MTB",
-    "distances": [
-      25,
-      40,
-      55
-    ],
-    "organizer": "Kloppen deze gegevens niet?",
-    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/pepernotentocht-2026",
-    "price": "",
-    "source": "GoDare",
-    "country": "NL",
-    "lat": 51.4899,
-    "lon": 5.8962,
-    "start": "Peelweg  47, 5813AD Ysselsteyn, Nederland"
-  },
-  {
-    "id": "fs-59438",
-    "title": "Scheffer Keukens Graveltocht",
-    "date": "2026-11-29",
-    "location": "Zelhem",
-    "type": "Gravel",
-    "distances": [
-      40,
-      80
-    ],
-    "organizer": "TC Zelhem",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59438/scheffer-keukens-graveltocht-2026",
-    "price": "€ 6,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.0068,
-    "lon": 6.3501,
-    "start": "Halseweg 31A, Zelhem, Nederland",
-    "startLat": 52.00591,
-    "startLon": 6.35714
-  },
-  {
-    "id": "fs-59439",
-    "title": "Scheffer Keukens MTB",
-    "date": "2026-11-29",
-    "location": "Zelhem",
-    "type": "MTB",
-    "distances": [
-      35,
-      50
-    ],
-    "organizer": "TC Zelhem",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/59439/scheffer-keukens-mtb-2026",
-    "price": "€ 6,00",
-    "source": "Fietssport.nl",
-    "country": "NL",
-    "lat": 52.0068,
-    "lon": 6.3501,
-    "start": "Kantine SEV - Halseweg 31 A Zelhem, Zelhem, Nederland",
-    "startLat": 52.00602,
-    "startLon": 6.35353
-  },
-  {
-    "id": "mb-20261129-zwevegem-transfo-bike-fest",
-    "title": "Transfo Bike Fest",
-    "date": "2026-11-29",
-    "location": "Zwevegem",
-    "type": "MTB",
-    "distances": [],
-    "organizer": "Guadal-Bikers",
-    "sourceUrl": "https://www.mountainbike.be/toertochten/20261129-zwevegem-transfo-bike-fest",
-    "price": "€ 7,00 – € 9,00",
-    "source": "Mountainbike.be",
-    "country": "BE",
-    "lat": 50.7829,
-    "lon": 3.3756,
-    "start": "Transfo Zwevegem, Blokellestraat 113 B, 8550 Zwevegem, België"
-  },
-  {
     "id": "mb-20261205-hertsberge-31e-bossen-van-vlaanderen",
     "title": "31e Bossen van Vlaanderen",
     "date": "2026-12-05",
@@ -676,6 +106,24 @@
     "start": "Clubpaviljoen TML Dommelstreek, Kervel 10, 5667 KN Geldrop, Nederland"
   },
   {
+    "id": "gd-rondje-geldrop-2",
+    "title": "Rondje Geldrop 2026",
+    "date": "2026-12-06",
+    "location": "Geldrop",
+    "type": "Gravel",
+    "distances": [
+      70
+    ],
+    "organizer": "WTC Café Wilhelmina",
+    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/rondje-geldrop-2",
+    "price": "",
+    "source": "GoDare",
+    "country": "NL",
+    "lat": 51.4227,
+    "lon": 5.5608,
+    "start": "Clubpaviljoen TML Dommelstreek Kervel  10, 5663AH Geldrop, Nederland"
+  },
+  {
     "id": "mb-20261206-grote-brogel-brueghelbikers-mtb-toertocht-",
     "title": "Brueghelbikers MTB Toertocht",
     "date": "2026-12-06",
@@ -777,6 +225,21 @@
     "start": "Sporthal De Berken, Kleitkalseide 109 A, 9990 Meldgem, België",
     "lat": 51.2089,
     "lon": 3.4452
+  },
+  {
+    "id": "bk-2026-12-06-mtb-gravel-grote-brogel-peer",
+    "title": "MTB & Gravel Grote Brogel",
+    "date": "2026-12-06",
+    "location": "Peer",
+    "type": "Both",
+    "distances": [],
+    "organizer": "",
+    "sourceUrl": "https://www.bikers.be/nl/evenement/mtb-gravel-grote-brogel/",
+    "price": "",
+    "source": "Bikers.be",
+    "country": "BE",
+    "lat": 51.2601,
+    "lon": 5.5073
   },
   {
     "id": "gb-2026-12-06-gravelty-viking",
@@ -943,6 +406,21 @@
     "lat": 51.5546,
     "lon": 4.5564,
     "start": "Restaurant Bargo, Bredasebaan, 4744 RZ Bosschenhoofd, Halderberge, Nederland"
+  },
+  {
+    "id": "bk-2026-12-12-der-des-der-anthisnes",
+    "title": "Der des Der",
+    "date": "2026-12-12",
+    "location": "Anthisnes",
+    "type": "MTB",
+    "distances": [],
+    "organizer": "",
+    "sourceUrl": "https://www.bikers.be/nl/evenement/der-des-der/",
+    "price": "",
+    "source": "Bikers.be",
+    "country": "BE",
+    "lat": 50.5023,
+    "lon": 5.5125
   },
   {
     "id": "fs-60468",
@@ -1140,6 +618,26 @@
     "lat": 52.4739,
     "lon": 4.6379,
     "start": "Strandpaviljoen Aloha, Reyndersweg 2, 1951 LA Velsen-Noord, Nederland"
+  },
+  {
+    "id": "gd-oliebollentocht-mtb-2026",
+    "title": "Oliebollentocht MTB 2026",
+    "date": "2026-12-12",
+    "location": "Voorthuizen",
+    "type": "MTB",
+    "distances": [
+      30,
+      45,
+      60
+    ],
+    "organizer": "TC Voorthuizen",
+    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/oliebollentocht-mtb-2026",
+    "price": "",
+    "source": "GoDare",
+    "country": "NL",
+    "lat": 52.1872,
+    "lon": 5.6072,
+    "start": "Bunckmanplein  1, 3781GG Voorthuizen, Nederland"
   },
   {
     "id": "my-21802",
@@ -1617,40 +1115,41 @@
     "start": "Sportpark Wesselopark, Noordeinde 5 C, 4481 BJ Kleotinge, Nederland"
   },
   {
-    "id": "tt-alleycat-race",
-    "title": "Alleycat Race",
+    "id": "gd-alleycat-race-vwb",
+    "title": "Alleycat Race   VWB",
     "date": "2026-12-19",
-    "location": "Knesselare (Aalter)",
+    "location": "Knesselare",
     "type": "Gravel",
     "distances": [
       50
     ],
     "organizer": "Pecora Cycling Club",
-    "sourceUrl": "https://www.toertochten.be/events/alleycat-race/",
-    "price": "€ 22,50",
-    "source": "Toertochten.be",
-    "lat": 51.1457,
-    "lon": 3.4032,
-    "country": "BE"
+    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/alleycat-race-vwb",
+    "price": "",
+    "source": "GoDare",
+    "country": "BE",
+    "lat": 51.1393,
+    "lon": 3.4124,
+    "start": "Flabuit, Prinsengoeddreef  33, 9910 Knesselare, België"
   },
   {
-    "id": "tt-pecora-gravel-rit",
-    "title": "Pecora Gravel rit",
+    "id": "gd-pecora-gravel-rit-vwb",
+    "title": "Pecora Gravel rit   VWB",
     "date": "2026-12-19",
-    "location": "Knesselare (Aalter)",
+    "location": "Knesselare",
     "type": "Gravel",
     "distances": [
-      43,
-      57,
+      55,
       100
     ],
     "organizer": "Pecora Cycling Club",
-    "sourceUrl": "https://www.toertochten.be/events/pecora-gravel-rit/",
+    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/pecora-gravel-rit-vwb",
     "price": "",
-    "source": "Toertochten.be",
+    "source": "GoDare",
+    "country": "BE",
     "lat": 51.1393,
     "lon": 3.4124,
-    "country": "BE"
+    "start": "Flabuit, Prinsengroeddreef  33, 9910 Knesselare, België"
   },
   {
     "id": "bk-2026-12-19-2-a-travers-la-foret-d-anlier-leglise",
@@ -1729,25 +1228,25 @@
     "startLon": 6.12992
   },
   {
-    "id": "gd-6e-gravel-spekenei-vwb",
-    "title": "6e Gravel SPEKenEI   VWB",
+    "id": "my-21839",
+    "title": "6e gravel Spek en Ei",
     "date": "2026-12-19",
     "location": "Rijkevorsel",
     "type": "Gravel",
     "distances": [
-      50,
-      70,
+      55,
+      75,
       90,
       110
     ],
-    "organizer": "GAMMELSE WIELERVRIENDEN VZW",
-    "sourceUrl": "https://www.godare.events/nl/events/gravel-ride-kalender/6e-gravel-spekenei-vwb",
+    "organizer": "De Gammelse wielervrienden",
+    "sourceUrl": "https://mtb-you.com/calendar/tour/21839/6e-gravel-spek-en-ei",
     "price": "",
-    "source": "GoDare",
+    "source": "MTB-You",
     "country": "BE",
-    "lat": 51.3504,
-    "lon": 4.7585,
-    "start": "Sporthal kuiperij, pioenstraat  19, 2310 Rijkevorsel, België"
+    "lat": 51.3552,
+    "lon": 4.7675,
+    "start": "sporthal Kuiperij, Pioenstraat 19, 2310 Rijkevorsel, Antwerpen, België"
   },
   {
     "id": "mb-20261219-zaamslag-eindejaars-stropielekker-veldtoertocht",
@@ -1988,6 +1487,21 @@
     "lat": 51.3504,
     "lon": 4.7585,
     "start": "Sporthal Kuiperij, Pioenstraat 19, 2310 Rijkevorsel, België"
+  },
+  {
+    "id": "bk-2026-12-20-6-gammelse-graveltocht-strade-spekenei-rijkevorsel",
+    "title": "6° Gammelse graveltocht “Strade Spekenei”",
+    "date": "2026-12-20",
+    "location": "Rijkevorsel",
+    "type": "Gravel",
+    "distances": [],
+    "organizer": "",
+    "sourceUrl": "https://www.bikers.be/nl/evenement/6-gammelse-graveltocht-strade-spekenei/",
+    "price": "",
+    "source": "Bikers.be",
+    "country": "BE",
+    "lat": 51.3552,
+    "lon": 4.7675
   },
   {
     "id": "mb-20261220-schoondijke-sluis-veldtoertocht-freewheel-039-79-schoondijke",
@@ -3013,6 +2527,28 @@
     "start": "Domein de Waalmeers, Waalstraat 188, 9870 Zulte, België"
   },
   {
+    "id": "fs-60499",
+    "title": "TFCS Nieuwjaarsrit 2027 Gravel",
+    "date": "2027-01-02",
+    "location": "Surhuisterveen",
+    "type": "Gravel",
+    "distances": [
+      25,
+      45,
+      70
+    ],
+    "organizer": "TFC Surhuisterveen",
+    "sourceUrl": "https://www.fietssport.nl/toertochten/60499/tfcs-nieuwjaarsrit-2027-gravel",
+    "price": "€ 6,00",
+    "source": "Fietssport.nl",
+    "country": "NL",
+    "lat": 53.1803,
+    "lon": 6.1701,
+    "start": "De Ketting, Surhuisterveen, Nederland",
+    "startLat": 53.17545,
+    "startLon": 6.17835
+  },
+  {
     "id": "fs-60387",
     "title": "Goed Begintocht Gravelride",
     "date": "2027-01-03",
@@ -3040,8 +2576,8 @@
     "location": "Escharen",
     "type": "MTB",
     "distances": [
-      35,
-      50
+      45,
+      55
     ],
     "organizer": "Maasland Cycling",
     "sourceUrl": "https://www.fietssport.nl/toertochten/60371/goed-begintocht-mtb",
@@ -3140,8 +2676,8 @@
     "location": "Markelo",
     "type": "Gravel",
     "distances": [
-      60,
-      90
+      55,
+      85
     ],
     "organizer": "Wielervereniging Holten",
     "sourceUrl": "https://www.fietssport.nl/toertochten/60251/beemd-en-bergtoer-gravel-holten-2027",
@@ -3161,10 +2697,9 @@
     "location": "Markelo",
     "type": "MTB",
     "distances": [
-      30,
-      45,
+      40,
       55,
-      65
+      70
     ],
     "organizer": "Wielervereniging Holten",
     "sourceUrl": "https://www.fietssport.nl/toertochten/60252/beemd-en-bergtoer-mtb-holten-2027",
@@ -3267,7 +2802,7 @@
     "country": "NL",
     "lat": 52.308,
     "lon": 6.5213,
-    "start": "Brekeldlaan 18 Rijssen, Rijssen, Nederland",
+    "start": "Brekeldlaan 18 RijssenParkeren bij:Sportpark de KoerbeltArend Baanstraat 102, Rijssen, Rijssen, Nederland",
     "startLat": 52.29928,
     "startLon": 6.50707
   },
@@ -3288,7 +2823,7 @@
     "country": "NL",
     "lat": 52.308,
     "lon": 6.5213,
-    "start": "Brekeldlaan 18, Rijssen, Rijssen, Nederland",
+    "start": "Brekeldlaan 18, RijssenParkeren bij:Sportpark de KoerbeltArend Baanstraat 102, in Rijssen, Rijssen, Nederland",
     "startLat": 52.29928,
     "startLon": 6.50707
   },
@@ -3424,7 +2959,7 @@
     "title": "Helden van Hemelrijk",
     "date": "2027-01-10",
     "location": "Volkel",
-    "type": "Gravel",
+    "type": "MTB",
     "distances": [
       30,
       60
@@ -3439,6 +2974,25 @@
     "start": "Zeelandsedijk, Volkel, Nederland",
     "startLat": 51.63334,
     "startLon": 5.66344
+  },
+  {
+    "id": "tt-helden-van-hemelrijk-graveleditie",
+    "title": "Helden van Hemelrijk Graveleditie",
+    "date": "2027-01-10",
+    "location": "Volkel",
+    "type": "Gravel",
+    "distances": [
+      30,
+      60,
+      90
+    ],
+    "organizer": "TWC Volkel",
+    "sourceUrl": "https://www.toertochten.be/events/helden-van-hemelrijk-graveleditie/",
+    "price": "€ 6,50",
+    "source": "Toertochten.be",
+    "lat": 51.6333,
+    "lon": 5.6634,
+    "country": "NL"
   },
   {
     "id": "tt-veldtoertocht-2027-01-10",
@@ -3481,8 +3035,27 @@
     "country": "BE"
   },
   {
+    "id": "gd-meel-by-day-2026",
+    "title": "Méél by Day 2026",
+    "date": "2027-01-13",
+    "location": "Meijel",
+    "type": "MTB",
+    "distances": [
+      40,
+      55
+    ],
+    "organizer": "TWC De Vélo",
+    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/meel-by-day-2026",
+    "price": "",
+    "source": "GoDare",
+    "country": "NL",
+    "lat": 51.3443,
+    "lon": 5.8855,
+    "start": "Dorpsstraat  19, 5768RX Meijel, Nederland"
+  },
+  {
     "id": "fs-60347",
-    "title": "B B Veldtoertocht 2027",
+    "title": "B+B Veldtoertocht 2027",
     "date": "2027-01-16",
     "location": "Staphorst",
     "type": "MTB",
@@ -3599,27 +3172,26 @@
     "country": "NL"
   },
   {
-    "id": "gd-bockentocht-mtb-antilopen-lage-mierde",
-    "title": "Bockentocht – MTB-Antilopen - Lage Mierde",
+    "id": "my-21840",
+    "title": "2027 MTB- en gravel Bockentocht 17 januari - Lage Mierde",
     "date": "2027-01-17",
-    "location": "Lage Mierde",
-    "type": "MTB",
+    "location": "Lage Mierde Reusel-De",
+    "type": "Both",
     "distances": [
-      25,
-      37,
       52,
-      65,
+      37,
+      25,
       85,
       105
     ],
-    "organizer": "MTB Antilopen",
-    "sourceUrl": "https://www.godare.events/nl/events/mountainbikekalender/bockentocht-mtb-antilopen-lage-mierde",
+    "organizer": "MTB-Antilopen",
+    "sourceUrl": "https://mtb-you.com/calendar/tour/21840/mtb-en-gravel-bockentocht-17-januari-lage-mierde",
     "price": "",
-    "source": "GoDare",
+    "source": "MTB-You",
     "country": "NL",
-    "lat": 51.4067,
-    "lon": 5.1492,
-    "start": "Sportpark SDO'39 Den Daalacker, Broekkant  11, 5094GA Lage Mierde, Nederland"
+    "lat": 51.4068,
+    "lon": 5.1469,
+    "start": "Sportpark Den Daalacker (v.v. SDO '39), Broekkant 11, 5094 GA Lage Mierde, Reusel-De Mierden, Nederland"
   },
   {
     "id": "my-21811",
@@ -4424,7 +3996,7 @@
   },
   {
     "id": "fs-60261",
-    "title": "Veluws Mooiste graveltocht",
+    "title": "Veluws Mooiste graveltocht 'From Stroe to The Loo'",
     "date": "2027-02-13",
     "location": "Stroe",
     "type": "Gravel",
@@ -4433,7 +4005,7 @@
       93
     ],
     "organizer": "TC Voorthuizen",
-    "sourceUrl": "https://www.fietssport.nl/toertochten/60261/veluws-mooiste-graveltocht",
+    "sourceUrl": "https://www.fietssport.nl/toertochten/60261/veluws-mooiste-graveltocht-from-stroe-to-the-loo",
     "price": "€ 10,00",
     "source": "Fietssport.nl",
     "country": "NL",
@@ -4450,8 +4022,8 @@
     "location": "Stroe",
     "type": "MTB",
     "distances": [
-      40,
-      55
+      45,
+      60
     ],
     "organizer": "TC Voorthuizen",
     "sourceUrl": "https://www.fietssport.nl/toertochten/60195/veluws-mooiste-mtb-tocht",
@@ -5120,6 +4692,27 @@
     "source": "Toertochten.be",
     "lat": 50.8611,
     "lon": 3.8781,
+    "country": "BE"
+  },
+  {
+    "id": "tt-9051-classic",
+    "title": "9051 Classic",
+    "date": "2027-04-18",
+    "location": "Sint-Denijs-Westrem",
+    "type": "Gravel",
+    "distances": [
+      20,
+      35,
+      60,
+      108,
+      52
+    ],
+    "organizer": "9051 DEMARREERT",
+    "sourceUrl": "https://www.toertochten.be/events/9051-classic/",
+    "price": "€ 5,00",
+    "source": "Toertochten.be",
+    "lat": 51.0217,
+    "lon": 3.6695,
     "country": "BE"
   },
   {

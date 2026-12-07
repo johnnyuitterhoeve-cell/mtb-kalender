@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T05:05:10+00:00",
+  "updated": "2026-12-07T05:05:34+00:00",
   "sources": [
     {
       "name": "Mountainbike.be",
       "status": "oud",
-      "count": 52,
-      "message": "toegang geweigerd (403)"
+      "count": 43,
+      "message": "geen nieuwe tochten opgehaald"
     },
     {
       "name": "Fietssport.nl",
@@ -16,31 +16,31 @@
     {
       "name": "MTB-You",
       "status": "ok",
-      "count": 19,
+      "count": 24,
       "message": ""
     },
     {
       "name": "GoDare",
       "status": "ok",
-      "count": 28,
+      "count": 25,
       "message": ""
     },
     {
       "name": "Gravelbike.be",
       "status": "ok",
-      "count": 6,
+      "count": 4,
       "message": ""
     },
     {
       "name": "Bikers.be",
       "status": "ok",
-      "count": 7,
+      "count": 4,
       "message": ""
     },
     {
       "name": "Toertochten.be",
       "status": "ok",
-      "count": 80,
+      "count": 79,
       "message": ""
     }
   ]

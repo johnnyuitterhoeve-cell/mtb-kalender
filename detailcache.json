@@ -1,34 +1,4 @@
 {
- "fs-56577": {
-  "fetched": "2026-11-30",
-  "organizer": "RTC Groenlo",
-  "price": "€ 12,50",
-  "start": "Kerkstraat 6",
-  "start_lat": 52.0413,
-  "start_lon": 6.61481,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59303": {
-  "fetched": "2026-11-30",
-  "organizer": "TC Voorthuizen",
-  "price": "€ 10,00",
-  "start": "Camping de Meidoorn, Welgelegenweg 9",
-  "start_lat": 52.17971,
-  "start_lon": 5.65494,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59456": {
-  "fetched": "2026-11-30",
-  "organizer": "Ren- en Toervereniging \"De Zwaluwen\"",
-  "price": "€ 9,00",
-  "start": "Fabriekstraat 47",
-  "start_lat": 51.95407,
-  "start_lon": 6.28909,
-  "start_partial": true,
-  "v": 2
- },
  "fs-59476": {
   "fetched": "2026-11-30",
   "organizer": "FTC CC '75",
@@ -36,16 +6,6 @@
   "start": "Ardoer camping Noetselerberg",
   "start_lat": 52.34958,
   "start_lon": 6.46017,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59477": {
-  "fetched": "2026-11-30",
-  "organizer": "T.S.C. Solo",
-  "price": "€ 7,00",
-  "start": "camping de Kuilen",
-  "start_lat": 51.37661,
-  "start_lon": 5.67139,
   "start_partial": true,
   "v": 2
  },
@@ -59,96 +19,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-59486": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC de Zwoegers",
-  "price": "€ 7,50",
-  "start": "Sportlaan 7",
-  "start_lat": 51.26105,
-  "start_lon": 5.56958,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59534": {
-  "fetched": "2026-11-30",
-  "organizer": "CYCLO'78 Wezep",
-  "price": "€ 9,00",
-  "start": "Vogelzang Veldweg",
-  "start_lat": 52.46357,
-  "start_lon": 6.02205,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59535": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC \"De Wekkers\"",
-  "price": "€ 7,00",
-  "start": "Sportpark Leeuwkensbroek, Kuilvenweg 9",
-  "start_lat": 51.47521,
-  "start_lon": 5.79826,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59536": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC \"De Wekkers\"",
-  "price": "€ 7,00",
-  "start": "Sportpark Leeuwkensbroek, Kuilvenweg 9",
-  "start_lat": 51.47521,
-  "start_lon": 5.79826,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59547": {
-  "fetched": "2026-11-30",
-  "organizer": "TC Wageningen '79",
-  "price": "€ 10,00",
-  "start": "Clubhuis TCW, Nudepark 81",
-  "start_lat": 51.95892,
-  "start_lon": 5.64658,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59575": {
-  "fetched": "2026-11-30",
-  "organizer": "TC Oploo-St. Anthonis",
-  "price": "€ 7,00",
-  "start": "Scouting Sint Patrick, St. Patrickpad 5, Sint Anthonis",
-  "start_lat": 51.62819,
-  "start_lon": 5.87329,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59705": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC Valkenswaard",
-  "price": "€ 7,00",
-  "start": "Frans van Beststraat 7a",
-  "start_lat": 51.35261,
-  "start_lon": 5.46437,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59735": {
-  "fetched": "2026-11-30",
-  "organizer": "OWsome bikers wielervereniging IJsselland",
-  "price": "€ 6,00",
-  "start": "Café Ruimzicht, Eikelhofweg 9, 8121CV Olst",
-  "start_lat": 52.32654,
-  "start_lon": 6.12992,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59739": {
-  "fetched": "2026-11-30",
-  "organizer": "Toerclub Hattem",
-  "price": "€ 10,00",
-  "start": "Konijnenbergerweg 2",
-  "start_lat": 52.45821,
-  "start_lon": 6.06707,
-  "start_partial": true,
-  "v": 2
- },
  "fs-59784": {
   "fetched": "2026-11-30",
   "organizer": "TWC De Voorsprong",
@@ -156,16 +26,6 @@
   "start": "Schoonstraat 99B",
   "start_lat": 51.72719,
   "start_lon": 5.53201,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59818": {
-  "fetched": "2026-11-30",
-  "organizer": "Stg. Wielersport Markelo",
-  "price": "€ 7,00",
-  "start": "De Haverkamp, Stationsstraat 28",
-  "start_lat": 52.23079,
-  "start_lon": 6.49713,
   "start_partial": true,
   "v": 2
  },
@@ -179,46 +39,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-59821": {
-  "fetched": "2026-11-30",
-  "organizer": "FTC CC '75",
-  "price": "€ 12,00",
-  "start": "Koemaste 11",
-  "start_lat": 52.38781,
-  "start_lon": 6.45735,
-  "start_partial": true,
-  "v": 2
- },
- "fs-59909": {
-  "fetched": "2026-11-30",
-  "organizer": "T.C. Axel",
-  "price": "€ 5,00",
-  "start": "Sportpark FC Axel, Sportlaan 11",
-  "start_lat": 51.26508,
-  "start_lon": 3.90838,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60001": {
-  "fetched": "2026-11-30",
-  "organizer": "WV Lonneker",
-  "price": "€ 6,00",
-  "start": "Kantine LSV Spölminkkamp 40 7524 DV Lonneker",
-  "start_lat": 52.24915,
-  "start_lon": 6.90689,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60033": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC Ons Verzet",
-  "price": "€ 7,00",
-  "start": "Pastoor van Winkelstraat",
-  "start_lat": 51.74594,
-  "start_lon": 5.63564,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60034": {
   "fetched": "2026-11-30",
   "organizer": "TWC Ons Verzet",
@@ -226,16 +46,6 @@
   "start": "Pastoor van Winkelstraat 2",
   "start_lat": 51.74594,
   "start_lon": 5.63564,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60060": {
-  "fetched": "2026-11-30",
-  "organizer": "Toerclub HWV Hardenberg",
-  "price": "€ 7,00",
-  "start": "Total Outdoor Vechtdal, Grote Beltenweg 17, Rheeze",
-  "start_lat": 52.54484,
-  "start_lon": 6.56996,
   "start_partial": true,
   "v": 2
  },
@@ -249,16 +59,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60149": {
-  "fetched": "2026-11-30",
-  "organizer": "TFC Surhúster Fyts Ploechje",
-  "price": "€ 8,50",
-  "start": "Bartemerwei 21a",
-  "start_lat": 53.20638,
-  "start_lon": 6.1803,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60154": {
   "fetched": "2026-11-30",
   "organizer": "Tourclub Rijssen",
@@ -266,26 +66,6 @@
   "start": "Brekeldlaan 18 RijssenParkeren bij:Sportpark de KoerbeltArend Baanstraat 102, Rijssen",
   "start_lat": 52.29928,
   "start_lon": 6.50707,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60155": {
-  "fetched": "2026-11-30",
-  "organizer": "Tourclub Rijssen",
-  "price": "€ 10,00",
-  "start": "Brekeldlaan 18, RijssenParkeren bij:Sportpark de KoerbeltArend Baanstraat 102, in Rijssen",
-  "start_lat": 52.29928,
-  "start_lon": 6.50707,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60175": {
-  "fetched": "2026-11-30",
-  "organizer": "SVDO Tourbuffels",
-  "price": "€ 10,00",
-  "start": "Café De Barbier, Dorpsstraat 54",
-  "start_lat": 52.39125,
-  "start_lon": 6.44966,
   "start_partial": true,
   "v": 2
  },
@@ -306,16 +86,6 @@
   "start": "Verbindingsweg 1A",
   "start_lat": 52.44111,
   "start_lon": 6.34383,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60212": {
-  "fetched": "2026-11-30",
-  "organizer": "Toer en Trimvereniging Uden",
-  "price": "€ 6,00",
-  "start": "Bedafseweg 22",
-  "start_lat": 51.6619,
-  "start_lon": 5.57774,
   "start_partial": true,
   "v": 2
  },
@@ -359,26 +129,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60252": {
-  "fetched": "2026-11-30",
-  "organizer": "Wielervereniging Holten",
-  "price": "€ 11,00",
-  "start": "Borkeldweg 1",
-  "start_lat": 52.26985,
-  "start_lon": 6.47333,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60255": {
-  "fetched": "2026-11-30",
-  "organizer": "Enforce Sport Events",
-  "price": "€ 52,00",
-  "start": "Norg",
-  "start_lat": 53.0699,
-  "start_lon": 6.46266,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60261": {
   "fetched": "2026-11-30",
   "organizer": "TC Voorthuizen",
@@ -386,16 +136,6 @@
   "start": "Camping de Meidoorn, Welgelegenweg 9",
   "start_lat": 52.18808,
   "start_lon": 5.66274,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60322": {
-  "fetched": "2026-11-30",
-  "organizer": "Stichting Wielerronde Rhenoy",
-  "price": "€ 0,00",
-  "start": "Dorpshuis 'De Betuwepoort'",
-  "start_lat": 51.88087,
-  "start_lon": 5.15104,
   "start_partial": true,
   "v": 2
  },
@@ -416,16 +156,6 @@
   "start": "Markt 26, 5554 CC Valkenswaard",
   "start_lat": 51.35056,
   "start_lon": 5.45859,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60347": {
-  "fetched": "2026-11-30",
-  "organizer": "WTC Staphorst-Rouveen",
-  "price": "€ 7,50",
-  "start": "Hoogeweg",
-  "start_lat": 52.6415,
-  "start_lon": 6.21223,
   "start_partial": true,
   "v": 2
  },
@@ -499,56 +229,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60462": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC De Contente",
-  "price": "€ 7,00",
-  "start": "Dijk 15",
-  "start_lat": 51.35793,
-  "start_lon": 5.31138,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60468": {
-  "fetched": "2026-11-30",
-  "organizer": "Mountainbikeclub Bar End",
-  "price": "€ 7,00",
-  "start": "Sportpark Orderbos 21",
-  "start_lat": 52.20037,
-  "start_lon": 5.91981,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60471": {
-  "fetched": "2026-11-30",
-  "organizer": "Wielerevenementen Leudal",
-  "price": "€ 10,00",
-  "start": "Ligteveld 2 Neer",
-  "start_lat": 51.26542,
-  "start_lon": 5.99627,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60474": {
-  "fetched": "2026-11-30",
-  "organizer": "Center Parcs Netherlands B.V.",
-  "price": "€ 99,00",
-  "start": "Peelheideweg 25",
-  "start_lat": 51.45904,
-  "start_lon": 5.94858,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60478": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC Asten",
-  "price": "€ 8,00",
-  "start": "Beatrixlaan 42",
-  "start_lat": 51.4525,
-  "start_lon": 5.7381,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60479": {
   "fetched": "2026-11-30",
   "organizer": "TWC Asten",
@@ -599,16 +279,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60521": {
-  "fetched": "2026-11-30",
-  "organizer": "Het Scherpe Woud",
-  "price": "€ 12,00",
-  "start": "S.V. De Valleivogels, Sportpark de Bree-West, Breelaan 123",
-  "start_lat": 52.08564,
-  "start_lon": 5.48444,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60574": {
   "fetched": "2026-11-30",
   "organizer": "FMC The Whoopers",
@@ -629,16 +299,6 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60576": {
-  "fetched": "2026-11-30",
-  "organizer": "Toerclub Overloon",
-  "price": "€ 6,00",
-  "start": "Museumpark 5A",
-  "start_lat": 51.57096,
-  "start_lon": 5.95288,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60637": {
   "fetched": "2026-11-30",
   "organizer": "RTV Steenwijk",
@@ -646,16 +306,6 @@
   "start": "Middenweg",
   "start_lat": 52.7888,
   "start_lon": 6.13865,
-  "start_partial": true,
-  "v": 2
- },
- "fs-60678": {
-  "fetched": "2026-11-30",
-  "organizer": "WV Lonneker",
-  "price": "€ 6,00",
-  "start": "Spölminkkamp 40",
-  "start_lat": 52.24981,
-  "start_lon": 6.90705,
   "start_partial": true,
   "v": 2
  },
@@ -669,18 +319,8 @@
   "start_partial": true,
   "v": 2
  },
- "fs-60747": {
-  "fetched": "2026-11-30",
-  "organizer": "IJsclub Ursem",
-  "price": "€ 10,00",
-  "start": "Walingsdijk 30",
-  "start_lat": 52.62323,
-  "start_lon": 4.89888,
-  "start_partial": true,
-  "v": 2
- },
  "fs-60772": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-14",
   "organizer": "WV Reto",
   "price": "€ 15,00",
   "start": "Daam Fockemalaan 5",
@@ -690,7 +330,7 @@
   "v": 2
  },
  "fs-60782": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-14",
   "organizer": "WV Reto",
   "price": "€ 15,00",
   "start": "Daam Fockemalaan 5",
@@ -700,7 +340,7 @@
   "v": 2
  },
  "fs-60847": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-14",
   "organizer": "Wielersport Texel",
   "price": "€ 19,50",
   "start": "Pontweg 1",
@@ -739,11 +379,52 @@
   "start_partial": true,
   "v": 2
  },
+ "fs-61048": {
+  "fetched": "2026-12-14",
+  "organizer": "Wielervereniging Noord-Veluwe",
+  "price": "€ 7,00",
+  "start": "Strokelweg 11A",
+  "start_lat": 52.32419,
+  "start_lon": 5.63651,
+  "start_partial": true,
+  "v": 2
+ },
+ "fs-61052": {
+  "fetched": "2026-12-14",
+  "organizer": "Wieler Vereniging Borger",
+  "price": "€ 7,00",
+  "start": "De Drift 3",
+  "start_lat": 52.91847,
+  "start_lon": 6.80511,
+  "start_partial": true,
+  "v": 2
+ },
+ "gd-achouffe-orval-achouffe": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Chaussée de Bruxelles   441 /bte 5, 7850 Edingen, België",
+  "v": 2
+ },
+ "gd-achouffe-verviers-achouffe": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Chaussée de Bruxelles    441/bte 5, 7850 Edingen, België",
+  "v": 2
+ },
  "gd-alleycat-race-vwb": {
   "fetched": "2026-11-30",
   "organizer": "Pecora Cycling Club",
   "price": "",
   "start": "Flabuit, Prinsengoeddreef  33, 9910 Knesselare, België",
+  "v": 2
+ },
+ "gd-atb-kersttocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Kloppen deze gegevens niet?",
+  "price": "",
+  "start": "Pastoor van Winkelstraat 2, 5374BJ Schaijk, Nederland",
   "v": 2
  },
  "gd-diagonale-mont-de-l-enclus-orval": {
@@ -767,6 +448,27 @@
   "start": "Abbaye d'Orval 1 Orval, 6823 Villers-devant-Orval, België",
   "v": 2
  },
+ "gd-diagonale-orval-verviers": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Abbaye d'Orval 1 Orval, 6820 Florenville, België",
+  "v": 2
+ },
+ "gd-diagonale-verviers-mt-de-l-enclus": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Parking du Parc Rodin x, Rue de Grandville, 4800 Verviers, België",
+  "v": 2
+ },
+ "gd-diagonale-verviers-orval": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Parking du Parc Rodin x, Rue de Grandville, 4800 Verviers, België",
+  "v": 2
+ },
  "gd-drenthe-1": {
   "fetched": "2026-11-30",
   "organizer": "Enforce Sport Events",
@@ -788,8 +490,15 @@
   "start": "Kristoffelheem, Schoolstraat  10, 3945 Oostham, België",
   "v": 2
  },
+ "gd-fernelmont-verviers-fernelmont": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "Chaussée de Bruxelles 441/bte 5, 7850 Edingen, België",
+  "v": 2
+ },
  "gd-gravel-tocht-de-wekkers-deurne-2026": {
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-14",
   "organizer": "TWC \"De Wekkers\"",
   "price": "",
   "start": "Sportpark Leeuwkensbroek, Kuilvenweg  9, 5752BC Deurne, Nederland",
@@ -802,18 +511,11 @@
   "start": "camping de Kuilen, 5711CN Someren, Nederland",
   "v": 2
  },
- "gd-kaffee-vtt-4": {
-  "fetched": "2026-11-30",
-  "organizer": "Scouts Tempeliers Gullegem-Moorsele",
+ "gd-marathon-maniac-6": {
+  "fetched": "2026-12-14",
+  "organizer": "eco mountainbike team vzw",
   "price": "",
-  "start": "Scouts Tempeliers Gullegem-Moorsele, Poststraat 29-31, 8560 Gullegem, België, Facebook",
-  "v": 2
- },
- "gd-letsride-vtt-cyclo-gravel-kidstour-wtc-adegem": {
-  "fetched": "2026-12-07",
-  "organizer": "WTC Adegem",
-  "price": "",
-  "start": "Sporthal Sint-Laureins, Dorpstraat 71, 9980 Sint-Laureins, België",
+  "start": "Sporthal Heverlee, Hertogstraat 180, 3001 Heverlee, België",
   "v": 2
  },
  "gd-meel-by-day-2026": {
@@ -823,11 +525,32 @@
   "start": "Dorpsstraat  19, 5768RX Meijel, Nederland",
   "v": 2
  },
- "gd-oliebollentocht-mtb-2026": {
-  "fetched": "2026-11-30",
-  "organizer": "TC Voorthuizen",
+ "gd-mons-viroinval-mons": {
+  "fetched": "2026-12-14",
+  "organizer": "2205 - FFBC",
   "price": "",
-  "start": "Bunckmanplein  1, 3781GG Voorthuizen, Nederland",
+  "start": "7850 Edingen, België",
+  "v": 2
+ },
+ "gd-mountainbike-toertocht-kortrijk-dutsel-vlaams-brabant-powered-by-clear-it-1": {
+  "fetched": "2026-12-14",
+  "organizer": "Chiro Kortrijk-Dutsel",
+  "price": "",
+  "start": "Feesttent achter Chirolokalen Kortrijk-Dutsel, Dreef  8A, 3220 Kortrijk-Dutsel, België",
+  "v": 2
+ },
+ "gd-mt-l-enclus-waterloo-mt-l-enclus": {
+  "fetched": "2026-12-14",
+  "organizer": "2205 - FFBC - GRAVEL",
+  "price": "",
+  "start": "bte 5, 7850 Edingen, België",
+  "v": 2
+ },
+ "gd-ourthe-and-bike": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
+  "price": "",
+  "start": "x Au choix, Sur la trace, 7850 Edingen, België",
   "v": 2
  },
  "gd-pecora-gravel-rit-vwb": {
@@ -844,13 +567,6 @@
   "start": "1000 Brussel, België",
   "v": 2
  },
- "gd-seyns-krieretocht-1": {
-  "fetched": "2026-11-30",
-  "organizer": "KRIERECROSSERS",
-  "price": "",
-  "start": "Gemeentelijke Basisschool, Dalestraat  38, 8554 Sint-Denijs, België",
-  "v": 2
- },
  "gd-smg-gravel-ride": {
   "fetched": "2026-11-30",
   "organizer": "Wielerclub Sport en Moedig Genk",
@@ -858,11 +574,32 @@
   "start": "Eendracht, richter  44, 3600 Genk, België",
   "v": 2
  },
- "gd-tripel-van-malle": {
-  "fetched": "2026-11-30",
-  "organizer": "White Cliffs of Malle",
+ "gd-stoneman-arduenna": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
   "price": "",
-  "start": "Sporthal Atheneum Malle, Herentalsebaan 56, 2390 Oostmalle, België",
+  "start": "x Au choix, Sur la trace, 7850 Edingen, België",
+  "v": 2
+ },
+ "gd-tgravel-toertocht-kortrijk-dutsel-vlaams-brabant-powered-by-clear-it": {
+  "fetched": "2026-12-14",
+  "organizer": "Chiro Kortrijk-Dutsel",
+  "price": "",
+  "start": "Feesttent achter Chirolokalen Kortrijk-Dutsel, Dreef 8A, 3220 Kortrijk-Dutsel, België",
+  "v": 2
+ },
+ "gd-ultra-tour-gravel-du-brabant-wallon": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - GRAVEL",
+  "price": "",
+  "start": "sur la trace, Sur le parcours, 7850 Edingen, België",
+  "v": 2
+ },
+ "gd-ultra-vtt-au-sud-de-namur": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
+  "price": "",
+  "start": "Province de Namur x Au choix sur la trace, Sur la Trace, 5000 Namur, België",
   "v": 2
  },
  "gd-ultra-vtt-bouillon": {
@@ -870,6 +607,13 @@
   "organizer": "Kloppen deze gegevens niet?",
   "price": "",
   "start": "Province du Luxembourg X Au choix, 6600 Bastogne, België",
+  "v": 2
+ },
+ "gd-ultra-vtt-d-anderlues": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
+  "price": "",
+  "start": "Province de Hainaut X Au choix, Sur la trace, 7000 Mons, België",
   "v": 2
  },
  "gd-ultra-vtt-des-forts-liegeois": {
@@ -886,11 +630,32 @@
   "start": "Province de Hainaut X Au choix, 7000 Mons, België",
   "v": 2
  },
+ "gd-ultra-vtt-du-pays-des-collines": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
+  "price": "",
+  "start": "Province de Hainaut X Au choix, Sur la trace, 7000 Mons, België",
+  "v": 2
+ },
+ "gd-ultra-vtt-en-brabant-wallon": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC - ULTRA",
+  "price": "",
+  "start": "Brabant Wallon, x Au choix, 1400 Monstreux, België",
+  "v": 2
+ },
  "gd-ultra-vtt-en-province-de-namur": {
   "fetched": "2026-11-30",
   "organizer": "Kloppen deze gegevens niet?",
   "price": "",
   "start": "Province de Namur x Au choix sur la trace, 5000 Namur, België",
+  "v": 2
+ },
+ "gd-viroinval-orval-viroinval": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC",
+  "price": "",
+  "start": "Chaussée de Bruxelles  441 bte  5, 7850 Edingen, België",
   "v": 2
  },
  "gd-vwb-gravelrit-vwb-2": {
@@ -900,182 +665,111 @@
   "start": "Sporthal, Berchovenstraat  25, 2390 Westmalle, België",
   "v": 2
  },
- "gd-zwoegers-atb-tocht-2026": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC de Zwoegers",
+ "gd-waterloo-fernelmont-waterloo": {
+  "fetched": "2026-12-14",
+  "organizer": "FFBC",
   "price": "",
-  "start": "Sporthal De Zuiderpoort, Sportlaan  1, 6023BL Budel-Schoot, Nederland",
+  "start": "bte 5, Chaussée de Bruxelles 441, 7850 Edingen, België",
   "v": 2
  },
- "gd-zwoegers-graveltocht-2026": {
-  "fetched": "2026-11-30",
-  "organizer": "TWC de Zwoegers",
-  "price": "",
-  "start": "Sportlaan  7, 6023BL Budel-Schoot, Nederland",
-  "v": 2
- },
- "mb-20261208-veerle-laakdal-okra-groepsrit-": {
-  "fetched": "2026-11-05",
-  "organizer": "OKRA",
-  "price": "",
-  "start": "Sporthal, Kwade Plas 1, 2431 Veerle Laakdal, België",
-  "title": "OKRA Groepsrit",
-  "v": 2
- },
- "mb-20261212-boekhoute-trapper-vtt-amp-cyclo": {
-  "fetched": "2026-11-05",
-  "organizer": "WTC Nellytraoers",
-  "price": "€ 6,00 – € 8,00",
-  "start": "Scoutslokalen Michiel De Ruyter, Vliet 20 A, 9961 Boekhoute, België",
-  "title": "Trapper VTT & Cyclo",
-  "v": 2
- },
- "mb-20261212-jabbeke-vtt-permeke-by-diapal": {
-  "fetched": "2026-11-05",
-  "organizer": "WTC Jabbeke",
-  "price": "€ 6,00 – € 7,00",
-  "start": "Vrijetijdscentrum, Vlamingveld 40, 8490 Jabbeke, België",
-  "title": "VTT Permeke by Diapal",
-  "v": 2
- },
- "mb-20261212-meijel-meel-by-night": {
-  "fetched": "2026-11-05",
-  "organizer": "TWC De Vélo",
+ "mb-20261219-hattem-30ste-hattems-mooiste": {
+  "fetched": "2026-12-14",
+  "organizer": "Toerclub Hattem",
   "price": "€ 8,00 – € 10,00",
-  "start": "De Heere van Meijel, Dorpsstraat 19, 5768 CD Meijel, Nederland",
-  "title": "Méél by Night",
+  "start": "Sportpark Het Achterveen, Konijnenbergerweg 2, 8051 CC Hattem, Nederland",
+  "title": "30ste Hattems Mooiste",
   "v": 2
  },
- "mb-20261212-sint-job-in-039-t-goor-4e-strade-grigi-gravelrit": {
-  "fetched": "2026-11-06",
-  "organizer": "Pedaleurs2960",
-  "price": "€ 12,00 – € 15,00",
-  "start": "Feestzaal ' t Goorhof, Berklei 18, 2960 Sint Job in ' t Goor, België",
-  "title": "4e Strade Grigi Gravelrit",
+ "mb-20261219-hombeek-Ucom2bike-the-hottest-ride": {
+  "fetched": "2026-12-14",
+  "organizer": "Ucom2bike",
+  "price": "€ 0,00",
+  "start": "Cafe Den Bruinvis, Frans Reyniersstraat 38, 2811 Hombeek, België",
+  "title": "Úcom2bike, The Hottest Ride",
   "v": 2
  },
- "mb-20261212-stroe-oliebollentocht-mtb": {
-  "fetched": "2026-11-05",
-  "organizer": "TC Voorthuizen",
-  "price": "€ 8,00 – € 10,50",
-  "start": "Camping de Meidoorn, Welgelegenweg 9, 3776 PR Stroe, Nederland",
-  "title": "Oliebollentocht MTB",
-  "v": 2
- },
- "mb-20261212-velsen-noord-pier-huisduinen-pier-strandtoertocht": {
-  "fetched": "2026-11-05",
-  "organizer": "HRTC DOK",
-  "price": "€ 17,00 – € 20,00",
-  "start": "Strandpaviljoen Aloha, Reyndersweg 2, 1951 LA Velsen-Noord, Nederland",
-  "title": "Pier - Huisduinen - Pier Strandtoertocht",
-  "v": 2
- },
- "mb-20261213-budel-zwoegers-atb-tocht": {
-  "fetched": "2026-11-05",
-  "organizer": "TWC de Zwoegers",
-  "price": "€ 6,50 – € 7,50",
-  "start": "Sporthal De Zuiderpoort, Sportlaan 1, 6021 KA Budel, Nederland",
-  "title": "Zwoegers ATB-tocht",
-  "v": 2
- },
- "mb-20261213-den-helder-hrtc-dok-mtb-napoleontocht": {
-  "fetched": "2026-11-05",
-  "organizer": "HRTC DOK",
-  "price": "€ 8,00 – € 10,00",
-  "start": "Ckubgebouw, Guldemondweg, 1785 CG Den helder, Nederland",
-  "title": "HRTC DOK - MTB Napoleontocht",
-  "v": 2
- },
- "mb-20261213-doetinchem-28e-hubo-rondje-doetinchem": {
-  "fetched": "2026-11-05",
-  "organizer": "R en TV De Zwaluwen",
-  "price": "€ 6,50 – € 7,50",
-  "start": "Clubhuis RTV De Zwaluwen, Fabriekstraat 47, 7005 AP Doetinchem, Nederland",
-  "title": "28e Hubo Rondje Doetinchem",
-  "v": 2
- },
- "mb-20261213-hollain-vtt-de-la-ferme-fleurie": {
-  "fetched": "2026-11-05",
-  "organizer": "Les Cent Amis de Bléharies",
-  "price": "€ 4,50 – € 6,00",
-  "start": "La Ferme Fleurie, Rue de Tournai 169, 7620 Hollain, België",
-  "title": "VTT de la Ferme Fleurie",
-  "v": 2
- },
- "mb-20261213-lonneker-op-en-um-039-n-bolt-mtb": {
-  "fetched": "2026-11-05",
-  "organizer": "WV Lonneker",
-  "price": "€ 5,00 – € 6,00",
-  "start": "Kantine VV LSV, Spölminkkamp 40, 7524 DV Lonneker, Nederland",
-  "title": "Op en um 'n Bölt MTB",
-  "v": 2
- },
- "mb-20261213-luyksgestel-plus-najaarstocht": {
-  "fetched": "2026-11-05",
-  "organizer": "TWC De Grensrijders",
-  "price": "€ 6,00 – € 7,00",
-  "start": "Sportpark, Rijt 2, 5575 CD Luyksgestel, Nederland",
-  "title": "PLUS - Najaarstocht",
-  "v": 2
- },
- "mb-20261213-meijel-meel-by-day": {
-  "fetched": "2026-11-05",
-  "organizer": "TWC De Vélo",
-  "price": "€ 6,00 – € 7,00",
-  "start": "De Heere van Meijel, Dorpsstraat 19, 5768 CD Meijel, Nederland",
-  "title": "Méél by Day",
-  "v": 2
- },
- "mb-20261213-otegem-seyns-winter-krieretocht": {
-  "fetched": "2026-11-05",
-  "organizer": "Krierecrossers",
-  "price": "€ 6,00 – € 8,00",
-  "start": "OC De Spoele, Scheldestraat 14, 8583 Otegem, België",
-  "title": "Seyns Winter Krieretocht",
-  "v": 2
- },
- "mb-20261213-sint-anthonis-tos-winter-veldtourtocht": {
-  "fetched": "2026-11-05",
-  "organizer": "TC Oploo-St. Anthonis",
-  "price": "€ 4,00 – € 6,00",
-  "start": "Scouting Sint Patrick, St. Patrickpad 5, 5845 HW Sint Anthonis, Nederland",
-  "title": "TOS Winter Veldtourtocht",
-  "v": 2
- },
- "mb-20261213-sint-job-in-039-t-goor-24e-veldtoertocht-pedaleurs2960": {
-  "fetched": "2026-11-05",
-  "organizer": "Pedaleurs2960",
-  "price": "€ 6,00 – € 8,00",
-  "start": "Zaal ' t Goorhof, Kerklei 18, 2960 Sint-Job-in-'t-Goor, België",
-  "title": "24e Veldtoertocht Pedaleurs2960",
-  "v": 2
- },
- "mb-20261219-kleotinge-mtb-en-wandeltocht-vv-kloetinge": {
-  "fetched": "2026-11-06",
+ "mb-20261219-kloetinge-mtb-en-wandeltocht-vv-kloetinge": {
+  "fetched": "2026-12-14",
   "organizer": "Voetbalvereniging Kloetinge",
   "price": "€ 7,50",
-  "start": "Sportpark Wesselopark, Noordeinde 5 C, 4481 BJ Kleotinge, Nederland",
+  "start": "Sportpark Wesselopark, Noordeinde 5 C, 4481 BJ Kloetinge, Nederland",
   "title": "MTB en Wandeltocht vv Kloetinge",
   "v": 2
  },
+ "mb-20261219-leglise-2e-a-travers-la-foret-d-039-anlier": {
+  "fetched": "2026-12-14",
+  "organizer": "Trustup-CC Chevigny",
+  "price": "€ 5,00 – € 10,00",
+  "start": "Centre Sportif, Rue Haut des Bruyères 26, 6860 Léglise, België",
+  "title": "2e A Travers la Forêt d'Anlier",
+  "v": 2
+ },
+ "mb-20261219-mariakerke-vtt-en-cyclotocht-ernest-van-der-haeghen": {
+  "fetched": "2026-12-14",
+  "organizer": "WC Arnold Standaert",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Voetbalkantine KSC Exc. Mariakerke, Polderkenslaan 30, 9030 Mariakerke, België",
+  "title": "VTT en Cyclotocht Ernest Van der haeghen",
+  "v": 2
+ },
  "mb-20261219-menen-xmass-toertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "vzw KWSC Menen",
   "price": "€ 6,00 – € 8,00",
   "start": "Park Ter Walle, J & M Sabbestraat 163, 8930 Menen, België",
   "title": "Xmass Toertocht",
   "v": 2
  },
+ "mb-20261219-olst-owsome-bikers-midwinter-jagermeistertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "OWsome Bikers",
+  "price": "€ 5,00 – € 6,00",
+  "start": "Café Ruimzicht, Eikelhofweg 9, 8121 CV Olst, Nederland",
+  "title": "OWsome-Bikers Midwinter Jägermeistertocht",
+  "v": 2
+ },
+ "mb-20261219-rijkevorsel-6e-gravel-spek-en-ei": {
+  "fetched": "2026-12-14",
+  "organizer": "Gammelse Wielervrienden",
+  "price": "€ 10,00 – € 14,00",
+  "start": "Sporthal Kuiperij, Pioenstraat 19, 2310 Rijkevorsel, België",
+  "title": "6e Gravel Spek en Ei",
+  "v": 2
+ },
  "mb-20261219-zaamslag-eindejaars-stropielekker-veldtoertocht": {
-  "fetched": "2026-11-15",
+  "fetched": "2026-12-14",
   "organizer": "St. Wielerbelangen 't Durp",
   "price": "€ 5,00",
   "start": "Sportpark, Sportlaan 1, 4543 AC Zaamslag, Nederland",
   "title": "Eindejaars Stropielekker Veldtoertocht",
   "v": 2
  },
+ "mb-20261220-deurne-atb-amp-graveltocht-twc-de-wekkers": {
+  "fetched": "2026-12-14",
+  "organizer": "TWC de Wekkers",
+  "price": "€ 6,00 – € 7,00",
+  "start": "ATB & Graveltocht TWC de Wekkers, Kuilvenweg 9, 5752 RR Deurne, Nederland",
+  "title": "ATB & Graveltocht TWC de Wekkers",
+  "v": 2
+ },
+ "mb-20261220-eersel-witrijt-midwintertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "TWC De Contente",
+  "price": "€ 6,00 – € 7,00",
+  "start": "Zwembad-Gemeentehuis, Dijk 15, 5521 AW Eersel, Nederland",
+  "title": "Witrijt Midwintertocht",
+  "v": 2
+ },
+ "mb-20261220-markelo-atb-kersttoertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Stg. Wielersport Markelo",
+  "price": "€ 6,00 – € 7,00",
+  "start": "De Haverkamp, Stationsstraat 28, 7475 AM Markelo, Nederland",
+  "title": "ATB Kersttoertocht",
+  "v": 2
+ },
  "mb-20261220-menen-xmass-toertocht-": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "vzw KWSC Menen",
   "price": "€ 6,00 – € 8,00",
   "start": "Park Ter Walle, J&M Sabbestraat 163, 8930 Menen, België",
@@ -1083,7 +777,7 @@
   "v": 2
  },
  "mb-20261220-peer-x-mas-mtb-toertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Cycling Club Peer",
   "price": "€ 6,00 – € 8,00",
   "start": "KRC Peer, Lindebosstraat, 3990 Peer, België",
@@ -1091,7 +785,7 @@
   "v": 2
  },
  "mb-20261220-rijkevorsel-mtb-kersthappening": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Gammelse Wielervrienden",
   "price": "€ 6,00 – € 8,00",
   "start": "Sporthal Kuiperij, Pioenstraat 19, 2310 Rijkevorsel, België",
@@ -1099,7 +793,7 @@
   "v": 2
  },
  "mb-20261220-schoondijke-sluis-veldtoertocht-freewheel-039-79-schoondijke": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Freewheel '79",
   "price": "€ 4,00 – € 5,00",
   "start": "Sportpark de Molenkreek, Tragel 28, 4507 JD Schoondijke (Sluis), Nederland",
@@ -1107,15 +801,23 @@
   "v": 2
  },
  "mb-20261220-stekene-polken-mtb": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Toelichting",
   "price": "€ 6,00 – € 8,00",
   "start": "Groentenloods Van Hooste, Polken 96, 9190 Stekene, België",
   "title": "Polken MTb",
   "v": 2
  },
+ "mb-20261220-villers-la-ville-10e-la-sartoise": {
+  "fetched": "2026-12-14",
+  "organizer": "Entente cycliste de Wallonie",
+  "price": "€ 7,00",
+  "start": "Hall Sportif, Chemin Bruyère du Coq, 1495 Villers-la-Ville, België",
+  "title": "10e la Sartoise",
+  "v": 2
+ },
  "mb-20261220-wuustwezel-gooreind-koerse-kerstgravel": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Gooreind Koerse",
   "price": "€ 12,00",
   "start": "Voetbal Gooreind VV, Eikendreef, 2990 Wuustwezel, België",
@@ -1123,23 +825,63 @@
   "v": 2
  },
  "mb-20261222-lichtaart-seniorenmountainbikers-okra-kerstrit": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "OKRA",
   "price": "€ 0,00",
   "start": "Sportcentrum, Molenstraat 54, 2460 Lichtaart, België",
   "title": "Seniorenmountainbikers OKRA - KERSTRIT",
   "v": 2
  },
+ "mb-20261226-anvaing-x-mas-bikers": {
+  "fetched": "2026-12-14",
+  "organizer": "L'Espoir Anvinois",
+  "price": "€ 6,00",
+  "start": "Maison de village, Drève du Château 1, 7910 Anvaing, België",
+  "title": "X-Mas Bikers",
+  "v": 2
+ },
+ "mb-20261226-neer-kerts-mtb-gravel-tocht-leudal": {
+  "fetched": "2026-12-14",
+  "organizer": "Wielerevenementen Leudal",
+  "price": "€ 4,00 – € 6,00",
+  "start": "Wielerbaan Maasveld, Ligteveld 2, 6086 NR Neer, Nederland",
+  "title": "Kerts MTB/Gravel Tocht Leudal",
+  "v": 2
+ },
  "mb-20261226-poppel-veldtoertocht-kfc-poppel": {
-  "fetched": "2026-11-08",
+  "fetched": "2026-12-14",
   "organizer": "KFC Poppel",
   "price": "€ 6,00",
   "start": "Kantine KFC Poppel, Steenweg Baarle 58, 2382 Poppel, België",
   "title": "Veldtoertocht KFC Poppel",
   "v": 2
  },
+ "mb-20261226-schaijk-atb-kersttocht": {
+  "fetched": "2026-12-14",
+  "organizer": "TWC Ons Verzet",
+  "price": "€ 6,00 – € 7,00",
+  "start": "Jeu de Boule, Bossestraat 10, 5374 HT Schaijk, Nederland",
+  "title": "ATB Kersttocht",
+  "v": 2
+ },
+ "mb-20261226-ursem-kerstcross-": {
+  "fetched": "2026-12-14",
+  "organizer": "IJsclub Ursem",
+  "price": "€ 10,00 – € 11,00",
+  "start": "Café Halfweg, Walingsdijk 30, 1645 RN Ursem, Nederland",
+  "title": "Kerstcross",
+  "v": 2
+ },
+ "mb-20261226-valkenswaard-kerstrit-van-nix": {
+  "fetched": "2026-12-14",
+  "organizer": "Clubke van Nix",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Café De Bel, Markt 26, 5554 CC Valkenswaard, Nederland",
+  "title": "Kerstrit van Nix",
+  "v": 2
+ },
  "mb-20261226-wingene-32e-kerstmeeting-vtt": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Sportvrienden-Bikeslippers",
   "price": "€ 6,00 – € 8,00",
   "start": "De Tuimelaar, Beernemstraat z/n, 8750 Wingene, België",
@@ -1147,23 +889,39 @@
   "v": 2
  },
  "mb-20261227-de-haan-sylvester-vtt": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "WTC De Zeevogels",
   "price": "€ 6,00 – € 8,00",
   "start": "Sportcentrum Haneveld, Nieuwe Steenweg 74, 8420 De Haan, België",
   "title": "Sylvester VTT",
   "v": 2
  },
+ "mb-20261227-duffel-kerstbike-": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC DEN BLAUWE HOEK",
+  "price": "€ 8,00",
+  "start": "Café Blauwen Hoek, Wandelingstraat 74, 2570 Duffel, België",
+  "title": "Kerstbike",
+  "v": 2
+ },
  "mb-20261227-hooglede-24e-mtb-cyclo-gitsbergtoertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "WTC De IJzerzonen",
   "price": "€ 6,00 – € 8,00",
   "start": "Sporthal Dominiek Savio, Koolskampstraat 24, 8830 Hooglede, België",
   "title": "24e MTB / Cyclo Gitsbergtoertocht",
   "v": 2
  },
+ "mb-20261227-wageningen-wageningse-wintertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "TC Wageningen '79",
+  "price": "€ 8,00 – € 10,00",
+  "start": "Clubhuis TCW,, Nudepark 81, 6702 DZ Wageningen, Nederland",
+  "title": "Wageningse Wintertocht",
+  "v": 2
+ },
  "mb-20261227-westmalle-mountainbiketoertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Fietsclub Westmalle",
   "price": "€ 6,00 – € 8,00",
   "start": "Gem. Sporthal, Berckhovestraat 25, 2390 Westmalle, België",
@@ -1171,7 +929,7 @@
   "v": 2
  },
  "mb-20261228-heverlee-marathon-maniac": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Eco MTB Team",
   "price": "€ 14,50 – € 32,50",
   "start": "Sporthal, Hertogstraat 182, 3001 Heverlee, België",
@@ -1179,83 +937,523 @@
   "v": 2
  },
  "mb-20261228-hooglede-24e-mtb-cyclo-gitsbergtoertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "WTC De IJzerzonen",
   "price": "€ 6,00 – € 8,00",
   "start": "Sporthal Dominiek Savio, Koolskampstraat 24, 8830 Hooglede, België",
   "title": "24e MTB / Cyclo Gitsbergtoertocht",
   "v": 2
  },
+ "mb-20261228-rheeze-tchwv-4e-kerstdag-mtb-toertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Toerclub HWV Hardenberg",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Total Outdoor Vechtdal, Grote Beltenweg 17, 7794 RA Rheeze, Nederland",
+  "title": "TCHWV 4e Kerstdag MTB Toertocht",
+  "v": 2
+ },
+ "mb-20261228-surhuizum-meint-beukema-classic": {
+  "fetched": "2026-12-14",
+  "organizer": "TFC Surhúster Fyts Ploechje",
+  "price": "€ 8,50 – € 10,00",
+  "start": "MFC DE Delfaert, Bartemerwei 21-A, 9283 TR SurHuizum, Nederland",
+  "title": "Meint Beukema Classic",
+  "v": 2
+ },
+ "mb-20261229-hellendoorn-zorgsaam-carbidtocht": {
+  "fetched": "2026-12-14",
+  "organizer": "FTC CC '75",
+  "price": "€ 10,00 – € 12,00",
+  "start": "Kantine VV Hllendoorn, Koemaste 2 B, 7447 AV Hellendoorn, Nederland",
+  "title": "ZorgSaam Carbidtocht",
+  "v": 2
+ },
+ "mb-20261229-norg-drenthe-200": {
+  "fetched": "2026-12-14",
+  "organizer": "Enforce Sport Events",
+  "price": "€ 65,00 – € 79,50",
+  "start": "MFC De Brinkhof, Brink 1, 9331 AA Norg, Nederland",
+  "title": "Drenthe 200",
+  "v": 2
+ },
  "mb-20261230-assebroek-34e-nieuwjaars-veldtoertocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "St Trudotrappers",
   "price": "€ 6,00 – € 8,00",
   "start": "Bloso Centrum Julien Saelens, Nijverheidsstraat 112, 8310 Assebroek, België",
   "title": "34e Nieuwjaars Veldtoertocht",
   "v": 2
  },
+ "mb-20261230-groenlo-citylido-klassieker": {
+  "fetched": "2026-12-14",
+  "organizer": "RTC Groenlo",
+  "price": "€ 10,50 – € 12,50",
+  "start": "CityLido, Kerkstraat 6, BA Groenlo, Nederland",
+  "title": "CityLido Klassieker",
+  "v": 2
+ },
+ "mb-20261230-scherpenzeel-eindejaarstocht-": {
+  "fetched": "2026-12-14",
+  "organizer": "Het Scherpe Woud",
+  "price": "€ 10,00 – € 12,00",
+  "start": "S.V. De Valleivogels, Breelaan 123, 3925 HM Scherpenzeel, Nederland",
+  "title": "Eindejaarstocht",
+  "v": 2
+ },
+ "mb-20261231-hattemerbroek-35e-heicom-oudejaarsveldtoertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "CYCLO'78 Wezep",
+  "price": "€ 9,00 – € 10,00",
+  "start": "VV Noord Veluwe Boys, Vogelzang Veldweg 50, 8094 PH Hattemerbroek, Nederland",
+  "title": "35e Heicom Oudejaarsveldtoertocht",
+  "v": 2
+ },
  "mb-20261231-retie-eindejaarstocht": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Blauwtrappers vzw",
   "price": "€ 5,00 – € 7,00",
   "start": "GC Den Dries, Kerkhofstraat24, 2470 Retie, België",
   "title": "Eindejaarstocht",
   "v": 2
  },
+ "mb-20261231-someren-atb-tocht-memorial-jo-boerekamp": {
+  "fetched": "2026-12-14",
+  "organizer": "T.S.C. Solo",
+  "price": "€ 5,00 – € 7,00",
+  "start": "Camping De Kuilen, Luikvenweg 15, 5712 PD Someren, Nederland",
+  "title": "ATB Tocht Memorial Jo Boerekamp",
+  "v": 2
+ },
  "mb-20261231-zulte-eindejaars-vtt-amp-cyclo-zulte": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "EindejaarsVTT Zulte",
   "price": "€ 8,00",
   "start": "Domein de Waalmeers, Waalstraat 188, 9870 Zulte, België",
   "title": "Eindejaars VTT & Cyclo Zulte",
   "v": 2
  },
+ "mb-20270103-escharen-goed-begintocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Maasland Cycling",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Sportpark De Kranenhof, Staatroepenweg 2 A, 5364 MV Escharen, Nederland",
+  "title": "Goed Begintocht",
+  "v": 2
+ },
  "mb-20270103-huijbergen-atb-toertocht-huijbergen": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "WC Huijbergen",
   "price": "€ 6,00",
   "start": "MFC De Kloek, Prior Borrekensstraat 1, 4635 AD Huijbergen, Nederland",
   "title": "ATB Toertocht Huijbergen",
   "v": 2
  },
+ "mb-20270103-londerzeel-29e-wintertocht-mtb-palmvelden": {
+  "fetched": "2026-12-14",
+  "organizer": "LTB Palmvelen",
+  "price": "€ 5,50 – € 10,00",
+  "start": "Voetbalterreinen FC Londerzeel United, Stuikberg 49, 1840 Londerzeel, België",
+  "title": "29e Wintertocht MTB Palmvelden",
+  "v": 2
+ },
+ "mb-20270103-malle-tripel-van-malle": {
+  "fetched": "2026-12-14",
+  "organizer": "White Cliffs of Malle",
+  "price": "€ 4,00 – € 6,00",
+  "start": "Sporthal GO Malle, Herentalsebaan, 2390 Malle, België",
+  "title": "Tripel van Malle",
+  "v": 2
+ },
+ "mb-20270103-markelo-beemd-en-bergtoer-mtb-holten": {
+  "fetched": "2026-12-14",
+  "organizer": "Wielervereniging Holten",
+  "price": "€ 9,00 – € 14,00",
+  "start": "Manege Snorrewind, Borkeldweg 1, 7475 RV Markelo, Nederland",
+  "title": "Beemd en bergtoer MTB Holten",
+  "v": 2
+ },
+ "mb-20270103-meer-veldtoertocht-": {
+  "fetched": "2026-12-14",
+  "organizer": "All Out",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Voetbalterrein KFC Meer, Werkhovensestraat 2, 2321 Meer, België",
+  "title": "Veldtoertocht",
+  "v": 2
+ },
+ "mb-20270107-as-seniorenmountainbikers-okra": {
+  "fetched": "2026-12-14",
+  "organizer": "OKRA",
+  "price": "",
+  "start": "Sporthal, Schuttenbergstraat 2, 3665 As, België",
+  "title": "Seniorenmountainbikers OKRA",
+  "v": 2
+ },
+ "mb-20270109-kemmel-29e-lockedyze-toertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "De Kodo's",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Lockedyze, Kemmelstraat 40, 8950 Kemmel, België",
+  "title": "29e Lockedyze toertocht",
+  "v": 2
+ },
+ "mb-20270109-rijssen-bike-basement-mtb-tocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Tourclub Rijssen",
+  "price": "€ 8,00 – € 10,00",
+  "start": "Sportpark, Brekeldlaan 18, 7462 PA Rijssen, Nederland",
+  "title": "Bike Basement MTB Tocht",
+  "v": 2
+ },
+ "mb-20270109-sijsele-de-acht-van-sijsele": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Olympia Sijsele",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Gem. Turnzaal, Lindeplein, 8340 Sijsele, België",
+  "title": "De Acht van Sijsele",
+  "v": 2
+ },
+ "mb-20270110-asten-veldtoertocht-asten": {
+  "fetched": "2026-12-14",
+  "organizer": "TWC Asten",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Sportcomplex Voetbalclub NWC, Baetrixlaan 42, 5721 LZ Asten, Nederland",
+  "title": "Veldtoertocht Asten",
+  "v": 2
+ },
+ "mb-20270110-axel-nieuwjaarsveldrit": {
+  "fetched": "2026-12-14",
+  "organizer": "TC Axel",
+  "price": "€ 6,00 – € 8,00",
+  "start": "http://www.wtcolympiasijsele.be/, Sportlaan 11, 4571 CD Axel, Nederland",
+  "title": "Nieuwjaarsveldrit",
+  "v": 2
+ },
+ "mb-20270110-bellefontaine-l-039-hivernale-vtt": {
+  "fetched": "2026-12-14",
+  "organizer": "CC Bellefontaine",
+  "price": "€ 3,00 – € 6,50",
+  "start": "Centre Sportif, Place J.Ch. de Hugo 77, 6730 Bellefontaine, België",
+  "title": "L'Hivernale VTT",
+  "v": 2
+ },
+ "mb-20270110-kemmel-29e-lockedyze-toertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "De Kodo's",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Lockedyze, Kemmelstraat 40, 8950 Kemmel, België",
+  "title": "29e Lockedyze toertocht",
+  "v": 2
+ },
  "mb-20270110-putte-gravel-mtb-tocht-": {
-  "fetched": "2026-11-08",
+  "fetched": "2026-12-14",
   "organizer": "TC De Spartaan",
   "price": "€ 6,00",
   "start": "Sporthal De Biezen, Schoolstraat 42, 4645 HN Putte, Nederland",
   "title": "Gravel/MTB Tocht",
   "v": 2
  },
+ "mb-20270110-valkenswaard-carprof-wils-nieuwjaarstocht": {
+  "fetched": "2026-12-14",
+  "organizer": "TWC Valkenswaard",
+  "price": "€ 6,00 – € 7,00",
+  "start": "Café Zaal Du Commerce, Frans van Beststraat 7 A, 5554 EA Valkenswaard, Nederland",
+  "title": "CarProf Wils Nieuwjaarstocht",
+  "v": 2
+ },
+ "mb-20270110-wortel-veldtoertocht-": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC De Zwaantjes",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Parochiezaal, POeoleinde 2, 2323 Wortel, België",
+  "title": "Veldtoertocht",
+  "v": 2
+ },
+ "mb-20270110-zele-schelde-en-durmerit-": {
+  "fetched": "2026-12-14",
+  "organizer": "Ronde van het Waasland",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Sportcentrum De Klodde, Dendermondebaan 10, 9240 Zele, België",
+  "title": "Schelde- en Durmerit",
+  "v": 2
+ },
+ "mb-20270116-staphorst-b-b-veldtoertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Staphorst-Rouveen",
+  "price": "€ 7,50 – € 12,50",
+  "start": "Sporthal Staphorst, Hoogeweg 21, 7951 DV Staphorst, Nederland",
+  "title": "B B Veldtoertocht",
+  "v": 2
+ },
+ "mb-20270116-varsenare-33e-door-en-rondom-varsenare": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Varsenare",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Oud Gemeentehuis, Oude Dorpsweg 70, 8490 Varsenare, België",
+  "title": "33e Door en rondom Varsenare",
+  "v": 2
+ },
+ "mb-20270117-aardenburg-mtb-poldertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Trimclub Aardenburg",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Voetbalkantine, Herendreef 57, 4527 HD Aardenburg, Nederland",
+  "title": "MTB Poldertocht",
+  "v": 2
+ },
+ "mb-20270117-berlare-jubileum-winter-vtt-amp-cyclo": {
+  "fetched": "2026-12-14",
+  "organizer": "CT Uitbergen 2.0",
+  "price": "€ 2,00 – € 8,00",
+  "start": "Voetbalcomplex SKV Overmere, Baron Tibbautstraat 38B, 9290 Berlare, België",
+  "title": "Jubileum Winter VTT & Cyclo",
+  "v": 2
+ },
+ "mb-20270117-brasschaat-rabc-veldtoertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Royal ANtwerp Bicycle Club",
+  "price": "€ 6,00 – € 8,00",
+  "start": "GIB, Door Verstraetelei 50, 2930 Brasschaat, België",
+  "title": "RABC Veldtoertocht",
+  "v": 2
+ },
+ "mb-20270117-clinge-sloeber-mtb-tocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Bonte Bikers en voetbalvereniging Clinge",
+  "price": "€ 6,00",
+  "start": "Sportcomplex Malpertuus (terrein VV Clinge), Malpertuuslaan 7, 4567 BM Clinge, Nederland",
+  "title": "Sloeber MTB-Tocht",
+  "v": 2
+ },
+ "mb-20270117-lage-mierde-bockentocht-ndash-mtb-gravel": {
+  "fetched": "2026-12-14",
+  "organizer": "MTB Antilopen",
+  "price": "€ 6,00",
+  "start": "Bockentocht – MTB/Gravel, Broekkant 11, 5094 GA Lage Mierde, Nederland",
+  "title": "Bockentocht – MTB/Gravel",
+  "v": 2
+ },
+ "mb-20270117-lommel-mtb-en-graveltocht-kattenbos-bevers": {
+  "fetched": "2026-12-14",
+  "organizer": "Kattenbos Bevers",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Kattenbos, Oude Diestersebaan 55, 3920 Lommel, België",
+  "title": "MTB en Graveltocht Kattenbos Bevers",
+  "v": 2
+ },
+ "mb-20270117-lonneker-droadnaegeltocht-": {
+  "fetched": "2026-12-14",
+  "organizer": "WV Lonneker",
+  "price": "€ 5,00 – € 6,00",
+  "start": "Kantine LSV, Spölminkkamp  40, 7524 DV Lonneker, Nederland",
+  "title": "Droadnaegeltocht",
+  "v": 2
+ },
+ "mb-20270117-moorslede-9e-pinguintocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Boskantrijders",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Koen Gheysens, Iepersestraat 52 B, 8890 Moorslede, België",
+  "title": "9e Pinguïntocht",
+  "v": 2
+ },
+ "mb-20270117-overloon-gerard-kocken-mtb-tocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Toerclub Overloon",
+  "price": "€ 4,00 – € 6,00",
+  "start": "Eetcafé Museumzicht, Musuempark 5 A, 5825 AM Overloon, Nederland",
+  "title": "Gérard kocken MTB Tocht",
+  "v": 2
+ },
+ "mb-20270117-rhenoy-veldtoertocht-039-hel-van-rhenoy-039-": {
+  "fetched": "2026-12-14",
+  "organizer": "St. Wielerronde Rhenoy",
+  "price": "€ 8,00 – € 10,00",
+  "start": "Dorpshuis 'De Betuwepoort', Kornelis van Wijnenstraat 1, 4152 EG Rhenoy, Nederland",
+  "title": "Veldtoertocht 'Hel van Rhenoy'",
+  "v": 2
+ },
+ "mb-20270117-rulles-rando-meilleurs-voeux": {
+  "fetched": "2026-12-14",
+  "organizer": "Rulles Biking Club",
+  "price": "€ 3,50 – € 7,00",
+  "start": "Salle du BC La Rulles, Rue Maurice Grévisse, 6724 Rulles, België",
+  "title": "Rando Meilleurs Voeux",
+  "v": 2
+ },
+ "mb-20270117-varsenare-33e-door-en-rondom-varsenare": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Varsenare",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Oud Gemeentehuis, Oude Dorpsweg 70, 8490 Varsenare, België",
+  "title": "33e Door en rondom Varsenare",
+  "v": 2
+ },
  "mb-20270123-ichtegem-ichtegemse-winter-vtt": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "KWTC Blijf Jong Ichtegem",
   "price": "€ 0,00 – € 8,00",
   "start": "Sportcentrum, Keibergstraat, 8480 Ichtegem, België",
   "title": "Ichtegemse Winter VTT",
   "v": 2
  },
+ "mb-20270123-kortrijk-mountainbiketocht-velofollies": {
+  "fetched": "2026-12-14",
+  "organizer": "WC KSV Bellegem",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Sportcampus De Lange Munte, Bad Godesberglaan 22, 8500 Kortrijk, België",
+  "title": "Mountainbiketocht Velofollies",
+  "v": 2
+ },
+ "mb-20270123-stekene-30e-trappers-trophy": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC De Sneltrappers",
+  "price": "€ 4,00 – € 6,00",
+  "start": "Broederschool, Nieuwstraat 17, 9190 Stekene, België",
+  "title": "30e Trappers Trophy",
+  "v": 2
+ },
+ "mb-20270124-belsele-mtb-ritten": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Kontakt",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Sporthal De Klavers, Sint-Andriesstraat 10, 9111 Belsele, België",
+  "title": "MTB Ritten",
+  "v": 2
+ },
+ "mb-20270124-halle-vtt-halle-zoersel-": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC De Trappers St. Antonius",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Den bremberg, Lotelinglaan 3, 2980 Halle, België",
+  "title": "VTT Halle-Zoersel",
+  "v": 2
+ },
+ "mb-20270124-hellendoorn-toffe-wintertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "SVDO Tourbuffels",
+  "price": "€ 8,00 – € 10,00",
+  "start": "Café De Barbier, Dorpsstraat 54, 7447 CT Hellendoorn, Nederland",
+  "title": "Toffe Wintertocht",
+  "v": 2
+ },
  "mb-20270124-ichtegem-ichtegemse-winter-vtt": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "KWTC Blijf Jong Ichtegem",
   "price": "€ 0,00 – € 8,00",
   "start": "Sportcentrum, Keibergstraat, 8480 ichtegem, België",
   "title": "Ichtegemse Winter VTT",
   "v": 2
  },
+ "mb-20270124-nieuwpoort-duin-strand-poldertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Sportdienst Nieuwpoort",
+  "price": "€ 5,00",
+  "start": "Sportdienst Nieuwpoort, Dudenhoflaan 2B, 8620 Nieuwpoort, België",
+  "title": "Duin-Strand-Poldertocht",
+  "v": 2
+ },
  "mb-20270124-wechelderzande-31e-mountainbiketoertocht-van-liever-bergaf": {
-  "fetched": "2026-11-05",
+  "fetched": "2026-12-14",
   "organizer": "Liever Bergaf",
   "price": "€ 5,00 – € 7,00",
   "start": "Voetbalkantine KFC De Vrede, Voetbalstraat 25, 2275 Wechelderzande, België",
   "title": "31e Mountainbiketoertocht van Liever Bergaf",
   "v": 2
  },
+ "mb-20270130-ingooigem-30e-omloop-vlaamse-ardennen": {
+  "fetched": "2026-12-14",
+  "organizer": "Kon. Wc Yvegem Sportief",
+  "price": "€ 6,00 – € 8,00",
+  "start": "OC De Linde, Sint Antoniusstraat 14, 8570 Ingooigem, België",
+  "title": "30e Omloop Vlaamse Ardennen",
+  "v": 2
+ },
+ "mb-20270130-lievegem-martinus-winter-vtt-amp-cyclo": {
+  "fetched": "2026-12-14",
+  "organizer": "Sportvereniging Zomergem",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Polyvalente Zaal Den Boer, De Boer 17, 9930 Lievegem, België",
+  "title": "Martinus Winter VTT & Cyclo",
+  "v": 2
+ },
+ "mb-20270131-hoogstraten-veldtoertocht-hoogstraatse-wielertoeristen": {
+  "fetched": "2026-12-14",
+  "organizer": "Hoogstraatse WT",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Klein Seminarie, Vrijheid 234, 2320 Hoogstraten, België",
+  "title": "Veldtoertocht Hoogstraatse Wielertoeristen",
+  "v": 2
+ },
+ "mb-20270131-lemelerveld-airco-service-slotman-wintermarathon": {
+  "fetched": "2026-12-14",
+  "organizer": "Cycling Lemelerveld",
+  "price": "€ 10,00 – € 16,00",
+  "start": "Sportpark, Verbindingsweg 1A, 8151 PP Lemelerveld, Nederland",
+  "title": "Airco Service Slotman Wintermarathon",
+  "v": 2
+ },
+ "mb-20270131-lievegem-martinus-winter-vtt-amp-cyclo": {
+  "fetched": "2026-12-14",
+  "organizer": "Sportvereniging Zomergem",
+  "price": "€ 6,00 – € 8,00",
+  "start": "Polyvalente Zaal Den Boer, De Boer 17, 9930 Lievegem, België",
+  "title": "Martinus Winter VTT & Cyclo",
+  "v": 2
+ },
+ "mb-20270131-uden-28e-atb-toertocht": {
+  "fetched": "2026-12-14",
+  "organizer": "Toer en Trimvereniging Uden",
+  "price": "€ 5,00 – € 6,00",
+  "start": "Fletcher Hotel, Bedafseweg 22, 5406 TM Uden, Nederland",
+  "title": "28e ATB toertocht",
+  "v": 2
+ },
  "mb-20270206-dikkebus-toertocht-dikkebus": {
-  "fetched": "2026-11-16",
+  "fetched": "2026-12-14",
   "organizer": "WVC Dikkebus",
   "price": "€ 6,00 – € 8,00",
   "start": "Dikkebusvijver, Dikkebusvijverstraat, 8900 Dikkebus, België",
   "title": "Toertocht Dikkebus",
+  "v": 2
+ },
+ "mb-20270213-sint-laureins-letsride-vtt-gravel-cyclo-kidstour-wtc-adegem": {
+  "fetched": "2026-12-14",
+  "organizer": "WTC Adegem",
+  "price": "€ 5,00 – € 7,00",
+  "start": "Sporthal, Dorpstraat 71, 9980 Sint-Laureins, België",
+  "title": "#LetsRide_VTT_Gravel_Cyclo_KidsTour_WTC Adegem",
+  "v": 2
+ },
+ "mb-20270221-huijbergen-mtb-tocht-roparunteam-14-in-039-t-uur": {
+  "fetched": "2026-12-14",
+  "organizer": "Roparunteam 14 in 't uur",
+  "price": "€ 9,00 – € 11,00",
+  "start": "Café Trapke Op, Weg naar Wouw 17, 4635 RJ Huijbergen, Nederland",
+  "title": "MTB Tocht Roparunteam 14 in 't Uur",
+  "v": 2
+ },
+ "mb-20270227-wevelgem-kaffee-vtt": {
+  "fetched": "2026-12-14",
+  "organizer": "Scouts Tempeliers Gullegem-Moorsele",
+  "price": "€ 5,00 – € 7,00",
+  "start": "Scouts Tempeliers Gullegem-Moorsele, Poststraat 29-31, 8560 Wevelgem, België",
+  "title": "Kaffée VTT",
+  "v": 2
+ },
+ "mb-20270228-mol-5e-mtb-toertocht-de-zandloper": {
+  "fetched": "2026-12-14",
+  "organizer": "Oudercomité GBS De Zandloper",
+  "price": "€ 5,00",
+  "start": "Gem. Basisschool De Zandloper, Gemeenteheistraat 1, 2400 Mol, België",
+  "title": "5e MTB Toertocht De Zandloper",
+  "v": 2
+ },
+ "mb-20270307-essen-vtt-pek-amp-slik": {
+  "fetched": "2026-12-14",
+  "organizer": "Pek&Slik",
+  "price": "€ 8,00",
+  "start": "Garage Felix, Nieuwmoersesteenweg 121B, 2910 Essen, België",
+  "title": "VTT Pek & Slik",
   "v": 2
  },
  "my-21342": {
@@ -1272,53 +1470,11 @@
   "start": "OC Albatros, Staatsbaan 241 D, 8610 Kortemark, West-Vlaanderen, België",
   "v": 2
  },
- "my-21575": {
-  "fetched": "2026-11-30",
-  "organizer": "",
-  "price": "",
-  "start": "Gemeentelijke basisschool De Zandloper, Gemeenteheistraat 1, 2400 Mol, Antwerpen, België",
-  "v": 2
- },
- "my-21673": {
-  "fetched": "2026-11-30",
-  "organizer": "",
-  "price": "",
-  "start": "Restaurant Bargo, Bredasebaan, 4744 RZ Bosschenhoofd, Halderberge, Nederland",
-  "v": 2
- },
  "my-21701": {
   "fetched": "2026-11-30",
   "organizer": "",
   "price": "",
   "start": "Jeugd- en SportArena, Dudenhofenlaan 2B, 8620 Nieuwpoort, West-Vlaanderen, België",
-  "v": 2
- },
- "my-21798": {
-  "fetched": "2026-11-30",
-  "organizer": "",
-  "price": "",
-  "start": "Garage Akkermans, Nieuwmoersesteenweg 121, 2910 Essen, Antwerpen, België",
-  "v": 2
- },
- "my-21802": {
-  "fetched": "2026-12-07",
-  "organizer": "",
-  "price": "",
-  "start": "Feestzaal Goorhof, Kerklei 18, 2960 Brecht, Antwerpen, België",
-  "v": 2
- },
- "my-21804": {
-  "fetched": "2026-12-07",
-  "organizer": "",
-  "price": "",
-  "start": "Sporthal Atheneum, Herentalsebaan 56, 2390 Malle, Antwerpen, België",
-  "v": 2
- },
- "my-21805": {
-  "fetched": "2026-12-07",
-  "organizer": "",
-  "price": "",
-  "start": "Café Trapke Op, Weg naar Wouw 17, 4635 RJ Huijbergen, Woensdrecht, Nederland",
   "v": 2
  },
  "my-21806": {
@@ -1329,66 +1485,17 @@
   "v": 2
  },
  "my-21810": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-14",
   "organizer": "",
   "price": "",
   "start": "Sporthal Berkenbeek, Nieuwmoerse Steenweg 113, 2990 Wuustwezel, Antwerpen, België",
   "v": 2
  },
- "my-21811": {
-  "fetched": "2026-11-23",
-  "organizer": "",
-  "price": "",
-  "start": "Voetbalterrein Kattenbos Sport, Oude Diestersebaan 55, 3920 Lommel, Limburg, België",
-  "v": 2
- },
  "my-21814": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-14",
   "organizer": "",
   "price": "",
   "start": "Sporthal Berckhoven, Berckhovenstraat 25, 2390 Malle, Antwerpen, België",
-  "v": 2
- },
- "my-21815": {
-  "fetched": "2026-11-23",
-  "organizer": "",
-  "price": "",
-  "start": "OUDE KASERNE, Rue des Quatre Fils Aymon, 7860 Lessines, Hainaut, België",
-  "v": 2
- },
- "my-21816": {
-  "fetched": "2026-11-23",
-  "organizer": "",
-  "price": "",
-  "start": "Café Blauwen Hoek, Wandelingstraat 74, 2570 Duffel, Antwerpen, België",
-  "v": 2
- },
- "my-21824": {
-  "fetched": "2026-11-23",
-  "organizer": "",
-  "price": "",
-  "start": "Feestzaal ' t Goorhof, Kerklei 18, 2960 Brecht, Antwerpen, België",
-  "v": 2
- },
- "my-21828": {
-  "fetched": "2026-11-23",
-  "organizer": "",
-  "price": "",
-  "start": "Chapiteau, Place du, 5140 Sombreffe, Namen, België",
-  "v": 2
- },
- "my-21839": {
-  "fetched": "2026-11-30",
-  "organizer": "",
-  "price": "",
-  "start": "sporthal Kuiperij, Pioenstraat 19, 2310 Rijkevorsel, Antwerpen, België",
-  "v": 2
- },
- "my-21840": {
-  "fetched": "2026-11-30",
-  "organizer": "",
-  "price": "",
-  "start": "Sportpark Den Daalacker (v.v. SDO '39), Broekkant 11, 5094 GA Lage Mierde, Reusel-De Mierden, Nederland",
   "v": 2
  },
  "my-21843": {
@@ -1398,32 +1505,18 @@
   "start": "Sportpark De Meren, Merenweg 2, 5513 NZ Wintelre, Eersel, Nederland",
   "v": 2
  },
- "my-21844": {
-  "fetched": "2026-12-07",
+ "my-21858": {
+  "fetched": "2026-12-14",
   "organizer": "",
   "price": "",
-  "start": "Sportcomplex Malpertuus (terrein VV Clinge), Malpertuuslaan 7, 4567 BM Clinge, Hulst, Nederland",
+  "start": "Schoolgebouw Seminarie, Vrijheid 234, 2320 Hoogstraten, Antwerpen, België",
   "v": 2
  },
- "my-21845": {
-  "fetched": "2026-12-07",
+ "my-21859": {
+  "fetched": "2026-12-14",
   "organizer": "",
   "price": "",
-  "start": "Centre Sportif, Rue du Haut-des-Bruyères 26, 6860 Léglise, Luxembourg, België",
-  "v": 2
- },
- "my-21846": {
-  "fetched": "2026-12-07",
-  "organizer": "",
-  "price": "",
-  "start": "Voetbalkantine KSC Exc. Mariakerke, Polderkenslaan 30, 9030 Gent, Oost-Vlaanderen, België",
-  "v": 2
- },
- "my-21852": {
-  "fetched": "2026-12-07",
-  "organizer": "",
-  "price": "",
-  "start": "Hall Sportif, Chemin Bruyère du coq, 1495 Villers-la-Ville, Brabant Wallon, België",
+  "start": "VBS Het Ooievaarsnest, Leegstraat 19, 9960 Assenede, Oost-Vlaanderen, België",
   "v": 2
  }
 }

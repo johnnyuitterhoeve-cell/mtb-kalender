@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-07T05:05:34+00:00",
+  "updated": "2026-12-14T05:10:41+00:00",
   "sources": [
     {
       "name": "Mountainbike.be",
-      "status": "oud",
-      "count": 43,
-      "message": "geen nieuwe tochten opgehaald"
+      "status": "ok",
+      "count": 98,
+      "message": ""
     },
     {
       "name": "Fietssport.nl",
       "status": "ok",
-      "count": 74,
+      "count": 40,
       "message": ""
     },
     {
       "name": "MTB-You",
       "status": "ok",
-      "count": 24,
+      "count": 9,
       "message": ""
     },
     {
       "name": "GoDare",
       "status": "ok",
-      "count": 25,
+      "count": 39,
       "message": ""
     },
     {
       "name": "Gravelbike.be",
       "status": "ok",
-      "count": 4,
+      "count": 86,
       "message": ""
     },
     {
       "name": "Bikers.be",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "message": ""
     },
     {
       "name": "Toertochten.be",
       "status": "ok",
-      "count": 79,
+      "count": 63,
       "message": ""
     }
   ]
